@@ -19,6 +19,7 @@ Aqui você encontra a documentação de cada sistema organizada por projeto e se
 | [PEPVagas](./2024-2-PEPVagas/) | 2024.2 | Plataforma de vagas de emprego |
 | [SGRST](./2024-2-Substituicao-Reposicao-Troca-Aulas/) | 2024.2 | Substituição, Reposição e Troca de Aulas |
 | [RED](./2026-2-gerenciaRED/) | 2026.2 | Regime de Exercícios Domiciliares |
+| [SACAE](./2026-2-SACAE/) | 2026.2 | Sistema Auxiliar da Coordenadoria de Apoio ao Ensino |
 
 ---
 
