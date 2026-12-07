@@ -1,45 +1,42 @@
 ---
 title: "Manual do Sistema de Gestão Nutricional - IFSP PEP"
+sidebar_label: "Página Inicial"
+sidebar_position: 0
 ---
 
-# **Manual do Sistema de Gestão Nutricional - IFSP PEP**
+# Manual do Sistema de Gestão Nutricional — IFSP PEP
 
-Bem-vindo ao **Manual do Sistema de Gestão Nutricional (SGN)** do IFSP - Campus Presidente Epitácio!
+Bem-vindo ao **Manual do Usuário do Sistema de Gestão Nutricional (SGN)** do Instituto Federal de São Paulo — Campus Presidente Epitácio.
 
-Este sistema foi desenvolvido para modernizar e integrar todos os processos da gestão nutricional institucional, oferecendo uma solução completa que abrange desde o cadastro de alimentos até a prestação de contas, proporcionando eficiência e transparência em todas as etapas.
+O SGN centraliza e integra a gestão nutricional e orçamentária da alimentação escolar, conectando o cadastro de fornecedores, contratos, empenhos, pedidos, entregas, pagamentos e estoque ao planejamento de alimentos, pratos e cardápios.
 
-## **Visão Geral do Sistema**
+![Tela inicial do Sistema de Gestão Nutricional](img/telainicio/dashboard.png)
 
-O SGN é uma plataforma web integrada que conecta toda a cadeia de gestão nutricional:
+## Visão Geral do Sistema
 
-## **Primeiros Passos...**
+O SGN é uma plataforma web integrada que conecta toda a cadeia de gestão nutricional institucional:
 
-### **1\. Comece pela Introdução**
+- **Fornecimento e Orçamento**: cadastro de [Fornecedores](./fornecedor/fornecedores/index.md), [Produtos em Estoque](./produto/produtos/index.md), [Contratos e Termos Aditivos (+25%)](./contrato/contratos/index.md) e [Empenhos e Reforços](./empenho/empenhos/index.md).
+- **Execução Financeira e Logística**: emissão de [Pedidos, Entregas (com suporte a decimais) e Pagamentos](./pedido/pedidos/index.md) com atualização automática de saldo de empenho e estoque.
+- **Planejamento Alimentar**: base de [Alimentos](./alimento/alimentos/index.md), receitas de [Pratos](./prato/pratos/index.md) com cálculo nutricional automático e [Cardápios](./cardapio/cardapios/index.md) com calendário mensal e consulta pública semanal para alunos (`/cardapio-semanal`).
+- **Administração e Rastreabilidade**: gerenciamento de [Usuários e Auditoria de Atividades](./perfis-usuario/tutoriais-usuarios/index.md).
 
-Leia a [Introdução](introducao/introducao/) para compreender a arquitetura e objetivos do sistema.
+## Primeiros Passos
 
-### **2\. Explore os Módulos**
+1. **Comece pela Introdução**: leia a [Introdução](./introducao/introducao/index.md) para conhecer o menu lateral, a busca rápida (`Ctrl + K`) e a tela inicial.
+2. **Acesse o sistema**: siga o [Guia de Login](./login/tutorial-login/index.md) utilizando seu prontuário e senha.
+3. **Configuração inicial recomendada**:
+   - Fluxo de compras: `Fornecedores → Produtos → Contratos → Empenhos`
+   - Fluxo nutricional: `Alimentos → Pratos → Cardápios`
+4. **Operação diária**: `Realizar Pedido → Registrar Entregas → Lançar Pagamentos → Registrar Saídas de Estoque → Relatórios`
 
-Familiarize-se com cada módulo através deste manual, seguindo a ordem do fluxo operacional.
+## Como navegar neste manual
 
-### **3\. Configuração Inicial**
+Use o **menu lateral à esquerda** para acessar cada módulo na ordem do fluxo operacional e o **índice à direita** para ir direto a uma seção da página. Cada módulo contém:
 
-Configure primeiro: Fornecedores → Contratos → Alimentos → Produtos
+- **Visão Geral**: objetivo, colunas exibidas, filtros, regras de negócio e integrações.
+- **Passo a Passo**: instruções objetivas com capturas de tela atualizadas da interface.
 
-### **4\. Operação Diária**
-
-Utilize: Cardápios → Pedidos → Controle de Estoque → Relatórios
-
-## **Navegação neste Manual**
-
-Utilize o **índice à direita** para navegar rapidamente entre as seções desta página. Cada módulo do sistema possuirá sua própria seção detalhada com:
-
-*   Objetivos e funcionalidades
-*   Passo a passo das operações
-*   Capturas de tela explicativas
-*   Dicas e boas práticas
-*   Solução de problemas comuns
-
-* * *
-
-**Dica:** Este manual é atualizado continuamente. Para dúvidas específicas ou sugestões de melhorias, entre em contato com a equipe de desenvolvimento.
+:::tip Dica
+Dentro do próprio SGN, você pode abrir este manual a qualquer momento pelo atalho **Manual do Usuário** no rodapé da barra lateral ou pelo ícone de livro no canto superior direito.
+:::

@@ -1,193 +1,81 @@
 ---
-title: "Perfis de Usuários - Nutricionistas"
+title: "Usuários e Auditoria"
+sidebar_label: "Usuários e Auditoria"
+sidebar_position: 1
 ---
 
-# Perfis de Usuários - Nutricionistas
+# Usuários e Auditoria
 
-**Localização**: Menu principal → Usuários
-
-* * *
+**Localização**: Menu lateral → **Administração** → **Usuários** (`/usuarios`) e **Auditoria** (`/atividades`)
 
 ## Visão Geral
 
-O Sistema de Gestão Nutricional do IFSP é desenvolvido especificamente para **Nutricionistas** que atuam no planejamento, controle e execução da alimentação escolar. O sistema possui um modelo de usuário único focado no perfil profissional de nutricionistas, permitindo acesso completo a todas as funcionalidades de gestão nutricional e administrativa.
+O grupo **Administração** reúne o gerenciamento de contas de **nutricionistas / operadores** do SGN e o **Histórico de Atividades (Auditoria)** com o registro rastreável das principais ações realizadas no sistema.
 
-## Perfil do Usuário Nutricionista
+Todos os usuários autenticados compartilham acesso completo aos módulos operacionais do SGN.
 
-### **Características do Perfil**
+## 1. Gestão de Usuários (`/usuarios`)
 
-*   **Público-alvo**: Nutricionistas do Instituto Federal de São Paulo (IFSP)
-*   **Identificação**: Prontuário institucional único
-*   **Acesso**: Completo a todos os módulos do sistema
-*   **Responsabilidades**: Gestão completa da alimentação escolar
+![Listagem de usuários cadastrados](../../img/telausuario/telausuarios.png)
 
-### **Dados do Usuário**
+### Colunas da tabela
 
-*   **Nome Completo**: Identificação profissional
-*   **Prontuário**: Número funcional no IFSP (único no sistema)
-*   **CPF**: Documento de identificação (opcional)
-*   **E-mail**: Contato institucional obrigatório
-*   **Telefone**: Contato direto (opcional)
-*   **Senha**: Acesso criptografado ao sistema
+| Coluna | Descrição |
+| :--- | :--- |
+| **NOME** | Nome completo do usuário |
+| **PRONTUÁRIO** | Identificação institucional única |
+| **EMAIL** | E-mail cadastrado (usado também para recuperação de senha) |
+| **CPF** | CPF validado |
+| **TELEFONE** | Telefone de contato |
+| **AÇÕES** | Menu consolidado (`⋮`) para editar ou excluir |
 
-## Funcionalidades Disponíveis
+### Cadastrar novo usuário
 
-### **1\. Planejamento Nutricional**
+1. Acesse **Administração → Usuários**.
+2. Clique no botão **Cadastrar Usuário** (`/register`).
+3. Preencha todos os **campos obrigatórios**:
+   - **Nome**: mínimo de 3 caracteres.
+   - **Prontuário**: formato institucional de **2 letras + 1 a 11 dígitos** (único no sistema).
+   - **E-mail**: e-mail válido e único no sistema.
+   - **CPF**: formato `XXX.XXX.XXX-XX` com validação de dígitos verificadores.
+   - **Telefone**: telefone válido com DDD.
+   - **Senha** e **Confirmar senha**: mínimo de **6 caracteres** (use o ícone de olho para exibir/ocultar).
 
-*   **Cadastro de Alimentos**: Base completa com informações nutricionais
-*   **Criação de Pratos**: Receitas padronizadas com cálculo nutricional
-*   **Elaboração de Cardápios**: Planejamento diário e semanal
-*   **Análise Nutricional**: Verificação de adequação nutricional
+![Formulário de cadastro de usuário](../../img/telausuario/cadastrar.png)
 
-### **2\. Gestão Administrativa**
+4. Clique em **Cadastrar / Salvar** para concluir.
 
-*   **Controle de Fornecedores**: Cadastro e gestão de empresas
-*   **Gestão de Contratos**: Controle de vigência e produtos
-*   **Empenhos Orçamentários**: Reserva e controle financeiro
-*   **Pedidos e Entregas**: Solicitações e recebimento de produtos
+### Editar ou excluir um usuário
 
-### **3\. Controle de Estoque**
+1. Localize o usuário na tabela.
+2. Abra o menu **`⋮`** na coluna **Ações** e clique em **Editar** (`/usuarios/edit/:id`) ou **Excluir**.
 
-*   **Cadastro de Produtos**: Controle de ingredientes e insumos
-*   **Movimentação**: Entrada e saída de produtos
-*   **Utilização**: Controle de uso em preparações
-*   **Relatórios**: Acompanhamento de consumo
+:::warning Regras e bloqueios
+- **Prontuário e e-mail únicos**: o sistema bloqueia cadastros duplicados.
+- **Autoexclusão bloqueada**: não é possível excluir a própria conta atualmente logada.
+:::
 
-### **4\. Gestão de Usuários**
+## 2. Alterar a própria senha (`/change-password`)
 
-*   **Cadastro de Colegas**: Inclusão de outros nutricionistas
-*   **Controle de Acesso**: Gerenciamento de senhas e permissões
-*   **Perfil Pessoal**: Atualização de dados próprios
+1. Clique no seu nome/avatar no canto superior direito da tela.
+2. Selecione **Alterar senha**.
+3. Informe os campos solicitados e confirme para atualizar sua credencial.
 
-## Como Gerenciar Usuários
+![Tela de alteração de senha](../../img/telausuario/alterar-senha.png)
 
-### **Cadastrar Novo Nutricionista**
+*(Caso tenha esquecido a senha antes de entrar no sistema, siga o guia [Recuperar Senha](../../login/tutorial-recuperar-senha/index.md).)*
 
-1.  **Acessar**: Menu → Usuários
-2.  Clique no botão **Cadastrar Usuário**.
-    
-    [![Cadastrar](../../img/telausuario/cadastrar.png)](../../img/telausuario/cadastrar.png)
-    
-3.  **Preencher Dados Obrigatórios**:
-    
-    *   **Nome**: Nome completo do profissional
-    *   **Prontuário**: Número funcional no IFSP
-    *   **E-mail**: E-mail institucional
-    *   **Senha**: Senha segura (mínimo 8 caracteres)
-    *   **Confirmar Senha**: Repetir senha para validação
-4.  **Dados Opcionais**:
-    
-    *   **CPF**: Documento de identificação
-    *   **Telefone**: Contato direto
-5.  **Validações do Sistema**:
-    
-    *   Prontuário único (não pode repetir)
-    *   E-mail válido
-    *   Senha com critérios de segurança
-    *   CPF válido (se informado)
+## 3. Auditoria — Histórico de Atividades (`/atividades`)
 
-### **Gerenciar Usuários Existentes**
+Em **Administração → Auditoria**, é possível consultar o histórico paginado de operações registradas pelo sistema, incluindo cancelamentos de pedidos com motivo e **estornos automáticos de saldo em pagamentos parciais**.
 
-1.  **Listar**: Visualizar todos os usuários cadastrados
-2.  **Buscar**: Pesquisar por nome, prontuário, e-mail ou CPF
-3.  **Editar**: Atualizar dados de qualquer usuário
-4.  **Excluir**: Remover usuários inativos
-5.  **Resetar Senha**: Recuperação via e-mail
+![Tela de histórico de atividades e auditoria](../../img/telainicio/auditoria.png)
 
-### **Atualizar Perfil Próprio**
+### Colunas exibidas
 
-1.  Clique em **Editar** na coluna de Ações.
-    
-    [![Editar](../../img/telausuario/editar.png)](../../img/telausuario/editar.png)
-    
-2.  A janela abrirá em modo de edição — altere os campos desejados e clique em **Salvar Alterações**.
-    
-
-## Sistema de Autenticação
-
-### **Login no Sistema**
-
-*   **Credenciais**: Prontuário + Senha
-
-### **Recuperação de Senha**
-
-1.  **Esqueci minha Senha**: na tela de [Login](../../login/tutorial-recuperar-senha/)
-2.  **Informar E-mail**: E-mail cadastrado no sistema
-3.  **Nova Senha Temporária**: Enviada por e-mail automaticamente
-4.  **Primeiro Acesso**: Obrigatório alterar senha temporária
-
-## Responsabilidades do Nutricionista
-
-### **Planejamento Alimentar**
-
-*   Elaborar cardápios nutricionalmente adequados
-*   Calcular porções e valores nutricionais
-*   Considerar faixa etária e necessidades específicas
-*   Garantir variedade e aceitação das preparações
-
-### **Controle Administrativo**
-
-*   Gerenciar contratos com fornecedores
-*   Controlar orçamento e empenhos
-*   Supervisionar entregas e qualidade dos produtos
-*   Manter estoque adequado de ingredientes
-
-### **Documentação e Relatórios**
-
-*   Gerar relatórios nutricionais
-*   Documentar cardápios executados
-*   Controlar custos por refeição
-*   Manter registros para auditoria
-
-### **Qualidade e Segurança**
-
-*   Garantir qualidade nutricional das refeições
-*   Controlar especificações de produtos
-*   Supervisionar condições de armazenamento
-*   Assegurar cumprimento das normas sanitárias
-
-## Validações e Restrições
-
-### **Cadastro de Usuários**
-
-*   **Prontuário Único**: Não permite duplicação
-*   **E-mail Obrigatório**: Para recuperação de senha
-*   **Validação de CPF**: Formato e dígitos verificadores
-*   **Critérios de Senha**: Mínimo 8 caracteres, segurança
-
-### **Controle de Acesso**
-
-*   **Autenticação Obrigatória**: Todas as funcionalidades protegidas
-*   **Sessão Controlada**: Timeout automático
-*   **Permissões Iguais**: Todos os usuários têm acesso completo
-
-## Boas Práticas
-
-### **Segurança**
-
-*   **Senhas Fortes**: Use combinações seguras
-*   **Logout Regular**: Encerre sessões ao terminar
-*   **E-mail Atualizado**: Mantenha contato válido
-*   **Dados Precisos**: Informações sempre atualizadas
-
-* * *
-
-## Suporte Técnico
-
-### **Problemas de Acesso**
-
-*   **Esqueci Senha**: Use recuperação por e-mail
-*   **Prontuário Bloqueado**: Contate administrador
-*   **Erro de Sistema**: Aguarde e tente novamente
-
-### **Dúvidas Funcionais**
-
-*   **Manuais Específicos**: Consulte documentação de cada módulo
-*   **Treinamento**: Solicite capacitação se necessário
-*   **Suporte**: Entre em contato com TI do IFSP
-
-### **Atualizações**
-
-*   **Novidades**: Acompanhe atualizações do sistema
-*   **Melhorias**: Sugira funcionalidades necessárias
-*   **Feedback**: Contribua para evolução do sistema
+| Coluna | Descrição |
+| :--- | :--- |
+| **TIPO** | Categoria/evento registrado |
+| **DESCRIÇÃO** | Resumo detalhado da operação executada |
+| **USUÁRIO** | Responsável pela ação |
+| **DATA/HORA** | Momento exato do registro |

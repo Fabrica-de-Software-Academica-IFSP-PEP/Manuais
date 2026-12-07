@@ -1,89 +1,70 @@
 ---
-title: "Introdução"
+title: "Introdução e Navegação"
+sidebar_label: "Visão Geral e Interface"
+sidebar_position: 1
 ---
 
-# Introdução
+# Introdução e Navegação
 
 ## Objetivo
 
-O Sistema de Gestão Nutricional (SGN) foi desenvolvido para modernizar e otimizar todos os processos relacionados à gestão nutricional do IFSP - Campus Presidente Epitácio, desde o planejamento de cardápios até o controle de estoque e prestação de contas.
+O **Sistema de Gestão Nutricional (SGN)** foi desenvolvido pela Fábrica de Software Acadêmica do IFSP — Campus Presidente Epitácio para modernizar o controle da alimentação escolar, integrando o planejamento nutricional à execução de contratos, empenhos, pedidos, entregas, pagamentos e estoque.
 
-Nessa documentação, você pode tirar suas dúvidas em:
+## Tela Inicial (Dashboard)
 
-✅ **Gerenciamento completo de alimentos e composições nutricionais**  
-✅ **Criação e controle de cardápios e pratos**  
-✅ **Gestão de fornecedores, contratos e compras**  
-✅ **Controle de estoque e utilização de produtos**  
-✅ **Geração de relatórios e prestação de contas**
+Após realizar login, o usuário acessa a tela **Início** (`/home`), que reúne:
 
-## Principais Módulos do Sistema
+- **Visão geral**: cartões com indicadores rápidos de **Produtos em estoque**, **Pedidos pendentes**, **Fornecedores ativos** e **Pratos disponíveis**, cada um com link direto para a listagem correspondente.
+- **Ações rápidas**: atalhos diretos para **Novo cardápio**, **Novo fornecedor**, **Novo prato** e **Novo empenho**.
 
-### 🍎 **Gestão de Alimentos**
+![Dashboard principal do SGN](../../img/telainicio/dashboard.png)
 
-*   Cadastro de alimentos com informações nutricionais completas
-*   Categorização de alimentos por grupos alimentares
-*   Composição nutricional detalhada (proteínas, carboidratos, vitaminas, etc.)
-*   Controle de ingredientes e suas proporções
+## Estrutura da Interface
 
-### 🍽️ **Cardápios e Pratos**
+### Menu lateral (Sidebar)
 
-*   Criação de pratos com cálculo automático de valores nutricionais
-*   Planejamento de cardápios diários e semanais
-*   Clonagem de cardápios para facilitar o planejamento
-*   Visualização pública de cardápios para alunos
+A navegação principal fica em uma **barra lateral persistente e responsiva**, organizada em cinco grupos:
 
-### 🏪 **Fornecedores e Contratos**
+| Grupo | Itens disponíveis |
+| :--- | :--- |
+| **Início** | Dashboard principal (`/home`) |
+| **Fornecimento** | Contratos, Empenhos, Fornecedores, Produtos em Estoque |
+| **Financeiro** | Pedidos Realizados, Pagamento de Pedidos, Realizar Pedido |
+| **Alimentação** | Cardápios, Calendário, Pratos, Alimentos |
+| **Administração** | Usuários, Auditoria |
 
-*   Cadastro completo de fornecedores com validação de CNPJ
-*   Gestão de contratos com controle de vigência
-*   Associação de produtos específicos por contrato
-*   Relatórios de contratos por período
+No rodapé da barra lateral está o atalho **Manual do Usuário**.
 
-### 🛒 **Compras e Pedidos**
+### Recolher e expandir o menu lateral
 
-*   Sistema completo de compras vinculadas a contratos
-*   Controle de empenhos e encerramento de compras
-*   Gestão de pedidos com status de entrega
-*   Registro de pagamentos e controle financeiro
+Clique na seta `<` ao lado do logotipo **SGN** para recolher a barra lateral e ganhar mais espaço horizontal para tabelas. No modo recolhido, os ícones exibem rótulos ao passar o mouse e abrem menus flutuantes com os subitens de cada grupo. Em telas menores (celulares/tablets), o menu abre como gaveta lateral.
 
-### 📦 **Controle de Estoque**
+![Menu lateral recolhido](../../img/telainicio/sidebar-recolhida.png)
 
-*   Cadastro de produtos com unidades de medida
-*   Controle de entrada via pedidos entregues
-*   Registro de utilização de produtos
-*   Alertas para produtos zerados ou com baixo estoque
-*   Relatórios de entrada e saída de produtos
+### Cabeçalho superior e Busca Rápida (`Ctrl + K`)
 
-### 📊 **Relatórios e Monitoramento**
+No topo da tela, o cabeçalho exibe:
 
-*   Relatórios de entrada de produtos por período
-*   Relatórios de saída e utilização de produtos
-*   Controle de pedidos pagos e entregas
-*   Histórico completo de atividades do sistema
-*   Dashboards com produtos em baixa quantidade
+- **Busca rápida** (`Buscar no sistema...` ou atalho `Ctrl + K`): abre um modal para localizar e navegar rapidamente para qualquer módulo ou rotina do sistema.
+- **Ícone do Manual**: acesso rápido a esta documentação.
+- **Menu do usuário**: mostra nome e prontuário logado, com opções para **Alterar senha** e **Sair**.
 
-## Benefícios do Sistema
+![Modal de busca rápida Ctrl+K](../../img/telainicio/busca-rapida.png)
 
-### ⚙️ **Eficiência Operacional**
+### Menu de ações nas tabelas (`⋮`)
 
-*   Automatização de cálculos nutricionais
-*   Integração completa entre compras, estoque e utilização
-*   Eliminação de processos manuais redundantes
+Nas listagens do sistema, as ações por linha (como *Visualizar*, *Editar*, *Clonar*, *Registrar saída*, *Encerrar* ou *Excluir*) ficam consolidadas no botão de **três pontos (`⋮`)** na coluna **Ações**, mantendo a tabela limpa e padronizada.
 
-### 🔒 **Controle e Segurança**
+## Fluxos Principais do Sistema
 
-*   Sistema de autenticação com diferentes perfis de usuário
-*   Rastreabilidade completa de todas as operações
-*   Controle de acesso por funcionalidades
+### Fluxo de Compras e Estoque
 
-### 📋 **Padronização de Processos**
+`Fornecedor → Produto → Contrato → Empenho (e Reforços) → Pedido → Entrega (entrada no estoque) → Pagamento → Utilização (saída do estoque)`
 
-*   Fluxo estruturado: Fornecedor → Contrato → Compra → Pedido → Estoque → Utilização
-*   Nomenclaturas e categorias padronizadas
-*   Processos de aprovação e controle bem definidos
+### Fluxo Nutricional
 
-### 📊 **Transparência e Prestação de Contas**
+`Alimentos (composição nutricional) → Pratos (cálculo automático) → Cardápios e Calendário → Cardápio Semanal Público (alunos)`
 
-*   Relatórios detalhados para auditoria
-*   Histórico completo de movimentações financeiras
-*   Controle de prazos de contratos e entregas
+### Acesso público para alunos
+
+Os alunos podem consultar a programação semanal de refeições diretamente pela rota **`/cardapio-semanal`**, **sem necessidade de login**. Consulte o módulo de [Cardápios](../../cardapio/cardapios/index.md) para mais detalhes.

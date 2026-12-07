@@ -1,162 +1,59 @@
 ---
-title: "Cardápios"
+title: "Cardápios — Visão Geral"
+sidebar_label: "Visão Geral"
+sidebar_position: 1
 ---
 
 # Cardápios
 
-* * *
+**Localização**: Menu lateral → **Alimentação** → **Cardápios** (`/cardapio`) e **Calendário** (`/cardapio/calendario`)
 
 ## Visão Geral
 
-A tela de Gestão de Cardápios é o módulo central do Sistema de Gestão Nutricional (SGN), responsável pelo planejamento e organização das refeições. Esta interface permite criar, visualizar, editar e gerenciar cardápios semanais completos, com cálculos nutricionais automáticos e integração total com o banco de _[Pratos](../../prato/pratos/)_ cadastrados.
+O módulo de **Cardápios** organiza os [Pratos](../../prato/pratos/index.md) em refeições diárias (como café da manhã, almoço e lanche), oferece uma visualização em **calendário mensal**, permite **clonar cardápios**, destacar o **Cardápio do Dia** e disponibiliza a **página pública semanal para alunos** sem necessidade de login.
 
-[![Tela de Cardápios](../../img/telacardapio/telacardapios.png)](../../img/telacardapio/telacardapios.png)
+![Tela principal de cardápios](../../img/telacardapio/telacardapios.png)
 
-## Características da Interface
+## Estrutura da Tela
 
-### Layout e Navegação
+### Ações no cabeçalho
 
-*   **Barra superior verde**: Menu principal com acesso a todos os módulos do sistema
-*   **Botão Voltar**: Navegação intuitiva para retornar à tela anterior
-*   **Design responsivo**: Interface adaptável para diferentes tamanhos de tela
-*   **Identidade visual consistente**: Seguindo o padrão verde do SGN
+- **Calendário**: abre a grade mensal de cardápios programados (`/cardapio/calendario`).
+- **Cardápios da Semana**: abre a visualização semanal (`/cardapio-semanal`).
+- **+ Novo Cardápio**: abre o formulário de criação de um novo cardápio diário (`/new-cardapio`).
 
-### Área Principal de Dados
+### Destaque do Cardápio do Dia
 
-A interface apresenta uma tabela organizada com as seguintes colunas:
+Logo abaixo do cabeçalho, o cartão **Cardápio do Dia** (com ícone de estrela) mostra o cardápio definido para a data atual. Caso nenhum tenha sido escolhido, basta selecionar a opção correspondente no menu de ações (`⋮`) de qualquer cardápio da listagem.
 
-#### Informações Exibidas
+### Ações por cardápio (`⋮`)
 
-*   **CARDÁPIO**: Nome e descrição do cardápio planejado
-*   **PERÍODO**: Data de início e fim de vigência
-*   **KCAL DIÁRIA**: Valor calórico total planejado por dia
-*   **STATUS**: Situação atual (Ativo, Inativo, Em Planejamento)
-*   **AÇÕES**: Botões para visualizar, editar, clonar e gerar relatórios
+Todas as ações de cada item ficam consolidadas no menu de **três pontos (`⋮`)**: visualizar, editar, clonar, definir como cardápio do dia e excluir.
 
-### Funcionalidades de Busca e Filtros
+:::info Remoção do botão "Compartilhar"
+O antigo botão **Compartilhar** foi removido da tela de cardápios. Para divulgação aos alunos, basta disponibilizar diretamente o endereço público **`/cardapio-semanal`**.
+:::
 
-*   **Campo de busca**: "Buscar por Cardápio" para filtrar registros rapidamente
-*   **Filtro por período**: Seleção de data de início e fim
-*   **Filtro por status**: Exibição de cardápios ativos, inativos ou em planejamento
-*   **Busca em tempo real**: Resultados atualizados conforme digitação
+## Calendário de Cardápios
 
-### Ações Disponíveis
+Em **Alimentação → Calendário** (`/cardapio/calendario`), é possível navegar entre meses (`<` e `>`), visualizar os cardápios agendados por dia e cadastrar ou editar programações diretamente pela data.
 
-*   **Novo Cardápio**: Botão verde no canto superior direito
-*   **Visualizar**: Ícone de olho para ver detalhes completos
-*   **Editar**: Ícone de lápis para modificar informações
-*   **Clonar**: Ícone de cópia para duplicar cardápios existentes
-*   **Compartilhar**: Ícone de link para gerar URLs de compartilhamento
-*   **Relatórios**: Acesso a relatórios detalhados e impressões
+![Calendário mensal de cardápios](../../img/telacardapio/calendario.png)
 
-## Dados dos Cardápios
+## Consulta Pública para Alunos (`/cardapio-semanal`)
 
-### Informações Nutricionais
+A rota **`/cardapio-semanal`** é **pública (não exige login)** e consome um endpoint somente leitura (`GET /cardapio-semanal-publico`), permitindo que estudantes e servidores consultem as refeições planejadas da semana sem redirecionamento para a tela de login.
 
-Cada cardápio possui cálculos automáticos de:
+- Por segurança e desempenho, a consulta pública limita o intervalo a no máximo **14 dias** por requisição.
 
-*   **Valor calórico diário** total
-*   **Distribuição de macronutrientes** (carboidratos, proteínas, gorduras)
-*   **Micronutrientes essenciais** (vitaminas e minerais)
-*   **Adequação nutricional** por faixa etária
-*   **Análise de custos** dos ingredientes
+![Visão pública do cardápio semanal para alunos](../../img/telacardapio/semanal-publico.png)
 
-### Estrutura Temporal
+## Regras e Validações
 
-*   **Períodos personalizáveis**: De dias a semanas completas
-*   **Refeições organizadas**: Café da manhã, almoço, lanche e jantar
-*   **Cardápio do dia**: Destaque para o menu atual
-*   **Histórico completo**: Registro de todos os cardápios anteriores
+- **Datas livres**: as telas ativas de criação e calendário permitem agendar ou consultar datas passadas, atuais e futuras.
+- **Cálculo nutricional**: os totais energéticos e nutricionais refletem os pratos vinculados às refeições do cardápio.
+- **Identidade visual**: todas as ações seguem a paleta verde padrão do SGN, sem duplicação de botões na tabela.
 
-## Funcionalidades Principais
-
-### Criação de Cardápios
-
-*   **Assistente de criação**: Processo guiado para novos cardápios
-*   **Seleção de pratos**: Integração com biblioteca de receitas cadastradas
-*   **Cálculo automático**: Valores nutricionais computados em tempo real
-*   **Validação nutricional**: Verificação de adequação às diretrizes
-*   **Definição de períodos**: Configuração flexível de datas
-
-### Visualização Detalhada
-
-*   **Visão semanal**: Grade completa com todas as refeições
-*   **Detalhes nutricionais**: Informações completas de cada dia
-*   **Lista de ingredientes**: Todos os alimentos utilizados
-*   **Modo de visualização pública**: Interface para consulta dos usuários
-
-### Edição e Atualização
-
-*   **Modificação de pratos**: Alteração de receitas em qualquer refeição
-*   **Ajustes nutricionais**: Otimização para atingir metas específicas
-*   **Substituições inteligentes**: Sugestões de alternativas equivalentes
-*   **Versionamento**: Controle de alterações com histórico
-*   **Aprovação**: Sistema de validação por nutricionistas
-
-### Clonagem de Cardápios
-
-*   **Duplicação completa**: Cópia de cardápios existentes
-*   **Adaptação de períodos**: Ajuste automático de datas
-*   **Modificações pontuais**: Alterações específicas em cardápios clonados
-*   **Reutilização eficiente**: Aproveitamento de planejamentos anteriores
-*   **Templates**: Criação de modelos reutilizáveis
-
-### Relatórios e Análises
-
-*   **Relatório semanal**: Visão completa do planejamento
-*   **Análise nutricional**: Detalhamento de macro e micronutrientes
-*   **Lista de compras**: Quantidades necessárias de cada ingrediente
-*   **Relatório de custos**: Análise financeira detalhada
-*   **Exportação em PDF**: Documentos prontos para impressão
-
-### Compartilhamento
-
-*   **Links públicos**: URLs para consulta externa
-*   **Visualização sem login**: Acesso público aos cardápios
-*   **QR Codes**: Códigos para acesso rápido via dispositivos móveis
-*   **Integração com murais**: Exibição em totens e painéis digitais
-*   **Notificações**: Alertas sobre novos cardápios disponíveis
-
-### Cardápio do Dia
-
-*   **Destaque especial**: Menu atual em evidência
-*   **Informações imediatas**: Refeições do dia facilmente visíveis
-*   **Status em tempo real**: Atualização automática diária
-*   **Acesso rápido**: Consulta instantânea para usuários
-*   **Detalhes nutricionais**: Informações completas disponíveis
-
-### Integração com Outros Módulos
-
-*   **Alimentos**: Base de dados nutricional completa
-*   **Pratos**: Receitas e preparações cadastradas
-*   **Compras**: Geração automática de listas de ingredientes
-*   **Relatórios**: Análises nutricionais e financeiras
-*   **Usuários**: Controle de acesso e permissões
-
-## Benefícios do Módulo
-
-### Eficiência no Planejamento
-
-*   **Automatização de cálculos**: Valores nutricionais computados automaticamente
-*   **Reutilização inteligente**: Clonagem e adaptação de cardápios existentes
-*   **Validação automática**: Verificação de adequação nutricional
-*   **Processo otimizado**: Fluxo de trabalho simplificado para nutricionistas
-*   **Redução de erros**: Minimização de falhas no planejamento
-
-### Controle Nutricional Rigoroso
-
-*   **Precisão nos cálculos**: Dados nutricionais confiáveis e atualizados
-*   **Adequação às normas**: Conformidade com diretrizes nutricionais oficiais
-*   **Rastreabilidade completa**: Histórico de todos os planejamentos
-*   **Monitoramento contínuo**: Acompanhamento da qualidade nutricional
-
-### Transparência e Comunicação
-
-*   **Acesso público**: Consulta aberta aos cardápios planejados
-*   **Compartilhamento fácil**: Link público para divulgação
-*   **Informação clara**: Apresentação organizada e compreensível
-*   **Atualização em tempo real**: Informações sempre atualizadas
-
-* * *
-
-**Dica:** Utilize a função de clonagem para aproveitar cardápios bem-sucedidos anteriores, fazendo apenas os ajustes necessários. Isso economiza tempo e mantém a qualidade nutricional já validada.
+:::tip Guia prático
+Veja todas as operações detalhadas em [Cardápios — Passo a Passo](../tutoriais-cardapio/index.md).
+:::

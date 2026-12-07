@@ -1,121 +1,43 @@
 ---
-title: "Alimentos"
+title: "Alimentos — Visão Geral"
+sidebar_label: "Visão Geral"
+sidebar_position: 1
 ---
 
 # Alimentos
 
-* * *
+**Localização**: Menu lateral → **Alimentação** → **Alimentos** (`/alimentos`)
 
 ## Visão Geral
 
-A tela de Gestão de Alimentos é um dos módulos fundamentais do Sistema de Gestão Nutricional (SGN). Esta interface permite cadastrar, visualizar, editar e gerenciar todos os alimentos utilizados no planejamento de _[Pratos](../../prato/pratos/)_, com informações nutricionais detalhadas e categorização organizada.
+O módulo de **Alimentos** mantém a base de dados nutricional usada como matéria-prima para montar os [Pratos](../../prato/pratos/index.md) e calcular automaticamente os nutrientes dos [Cardápios](../../cardapio/cardapios/index.md). Os valores nutricionais são referenciados por **100 g** do alimento.
 
-[![Tela de Alimentos Cadastrados](../../img/telaalimento/telaalimentos.png)](../../img/telaalimento/telaalimentos.png)
+![Listagem de alimentos cadastrados](../../img/telaalimento/telaalimentos.png)
 
-## Características da Interface
+## Estrutura da Tela
 
-### Layout e Navegação
+### Ações principais
 
-*   **Barra superior verde**: Menu principal com acesso a todos os módulos do sistema
-*   **Botão Voltar**: Navegação intuitiva para retornar à tela anterior
-*   **Design responsivo**: Interface adaptável para diferentes tamanhos de tela
-*   **Identidade visual consistente**: Seguindo o padrão verde do SGN
+- **Novo Alimento**: abre o formulário de cadastro com informações básicas e composição nutricional (`/alimentos/create`).
+- **Campo de pesquisa**: filtra alimentos em tempo real pelo nome.
+- **Paginação**: navegação entre páginas da base nutricional (**Anterior** / **Próxima**).
 
-### Área Principal de Dados
+### Colunas da tabela
 
-A interface apresenta uma tabela organizada com as seguintes colunas:
+| Coluna | Descrição |
+| :--- | :--- |
+| **NOME** | Nome completo e descritivo do alimento |
+| **CATEGORIA** | Grupo alimentar vinculado (ex.: Cereais, Leguminosas, Carnes, Vegetais) |
+| **CALORIAS** | Valor energético em `kcal` (por 100 g) |
+| **UMIDADE** | Percentual de umidade do alimento (`%`) |
+| **AÇÕES** | Menu consolidado (`⋮`) para visualizar composição, editar ou excluir |
 
-#### Informações Exibidas
+## Regras e Validações
 
-*   **ALIMENTO**: Nome completo e descrição do alimento
-*   **CALORIAS (KCAL)**: Valor energético por 100g do alimento
-*   **UNIDADE (%)**: Unidade de medida padrão para cálculos
-*   **CATEGORIA**: Classificação do alimento por grupo alimentar
-*   **AÇÕES**: Botões para editar, excluir e visualizar detalhes
+- **Categoria válida**: cada alimento é associado a uma categoria alimentar cadastrada (nomes de categoria são únicos no sistema).
+- **Nutrientes vinculados**: macro e micronutrientes informados são associados à tabela de composição do alimento para cálculo nos pratos.
+- **Exclusão protegida**: não é possível excluir um alimento que esteja sendo usado como ingrediente em algum **prato**.
 
-### Funcionalidades de Busca
-
-*   **Campo de busca**: "Buscar por Alimento" para filtrar registros rapidamente
-*   **Filtro em tempo real**: Resultados atualizados conforme digitação
-
-### Ações Disponíveis
-
-*   **Cadastrar Alimento**: Botão verde no canto superior direito
-*   **Editar**: Ícone de lápis para modificar informações
-*   **Excluir**: Ícone de lixeira para remover alimentos
-*   **Visualizar**: Ícone de olho para ver detalhes completos
-
-## Dados dos Alimentos
-
-### Informações Nutricionais
-
-Cada alimento possui dados precisos de:
-
-*   **Valor calórico** por 100g
-*   **Unidade de medida** padrão
-*   **Categoria alimentar** para organização
-*   **Composição nutricional** detalhada (acessível via visualização)
-
-## Funcionalidades Principais
-
-### Cadastro de Alimentos
-
-*   Registro completo com informações nutricionais
-*   Categorização por grupos alimentares
-*   Validação de dados obrigatórios
-*   Integração com tabelas nutricionais oficiais
-
-### Pesquisa e Filtros
-
-*   Busca por nome do alimento
-*   Filtros por categoria
-*   Ordenação por diferentes critérios
-*   Resultados em tempo real
-
-### Edição e Atualização
-
-*   Modificação de informações cadastradas
-*   Atualização de valores nutricionais
-*   Correção de categorias
-*   Histórico de alterações
-
-### Visualização Detalhada
-
-*   Informações nutricionais completas
-*   Composição de macros e micronutrientes
-*   Dados de origem e fonte
-*   Recomendações de uso
-
-### Exclusão Controlada
-
-*   Verificação de vínculos com pratos
-*   Confirmação de exclusão
-*   Proteção contra remoção acidental
-*   Backup de dados removidos
-
-### Integração com Outros Módulos
-
-*   **Pratos**: Alimentos usados como ingredientes
-*   **Cardápios**: Cálculos nutricionais automáticos
-*   **Relatórios**: Análises de consumo nutricional
-*   **Compras**: Planejamento de aquisições
-
-## Benefícios do Módulo
-
-### Eficiência
-
-*   Centralização de informações nutricionais
-*   Busca rápida e filtros inteligentes
-*   Integração completa com outros módulos
-*   Redução de erros em cálculos
-
-### Precisão Nutricional
-
-*   Dados confiáveis e atualizados
-*   Cálculos automáticos precisos
-*   Rastreabilidade de informações
-*   Conformidade com normas técnicas
-
-* * *
-
-**Dica:** Mantenha sempre uma base de dados atualizada e bem categorizada para garantir a qualidade dos cardápios e a precisão dos cálculos nutricionais.
+:::tip Guia prático
+Veja como cadastrar, editar, visualizar e excluir alimentos em [Alimentos — Passo a Passo](../tutoriais-alimento/index.md).
+:::

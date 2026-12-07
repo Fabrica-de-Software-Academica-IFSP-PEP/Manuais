@@ -1,151 +1,80 @@
 ---
-title: "Pedidos"
+title: "Pedidos e Pagamentos — Passo a Passo"
+sidebar_label: "Passo a Passo"
+sidebar_position: 2
 ---
 
-# Pedidos
+# Pedidos, Entregas e Pagamentos — Passo a Passo
 
-**Localização**: Menu principal → Pedidos
+## 1. Realizar um novo pedido
 
-* * *
+1. No menu lateral, clique em **Financeiro → Realizar Pedido** *(ou clique em **+ Realizar pedido** na tela de Pedidos Realizados)*.
+2. Preencha os **Dados do pedido**:
+   - **Data do pedido**: informe qualquer data válida (a vigência do contrato aparece abaixo apenas como informação e não bloqueia o lançamento).
+   - **Fornecedor**: selecione a empresa.
+   - **Contrato**: selecione o contrato desejado.
+   - **Nota de empenho**: selecione um empenho ativo (em andamento).
+3. Clique em **Carregar produtos**.
 
-## Visão Geral
+![Formulário para realizar novo pedido](../../img/telapedido/cadastro.png)
 
-Nesta tela você gerencia os pedidos da instituição: cadastrar, editar, visualizar, excluir e gerar relatórios. Os pedidos são solicitações de compra realizadas junto aos [Fornecedores](../../fornecedor/tutoriais-fornecedor/), baseadas nos [Contratos](../../contrato/tutoriais-contrato/) vigentes e controladas pelos [Empenhos](../../empenho/tutoriais-empenho/) orçamentários.
+4. Informe a quantidade desejada para cada produto (ao menos um item com quantidade maior que zero, respeitando o saldo disponível do empenho).
+5. Clique em **Revisar pedido**, confira o resumo no modal e clique em **Confirmar e salvar**.
 
-[![Tela de Pedidos Cadastrados](../../img/telapedido/telapedidos.png)](../../img/telapedido/telapedidos.png)
+## 2. Visualizar detalhes ou cancelar um pedido
 
-## Ações principais (barra superior)
+1. Em **Financeiro → Pedidos Realizados**, clique no número do pedido (`#ID`) ou use o menu **`⋮` → Visualizar** (`/visualizarPedido/:id`).
+2. A tela exibe **Informações gerais**, **Itens**, **Entregas** e **Pagamento**, além de atalhos para o empenho e para a tela de pagamento.
 
-*   **Novo Pedido** — abre a janela de cadastro.
-*   **Gerar Relatório** — gera relatório por período ou status.
-*   **Filtros por Status** — botões para filtrar:
-*   **Todos os Pedidos** — visualização completa
-*   **Sem Entrega** — pedidos aguardando recebimento
-*   **Com Entrega** — pedidos já recebidos
-*   **Pagamentos** — controle financeiro dos pedidos
-*   **Campo de pesquisa** (à direita) — pesquisa/filtra os registros por dados do pedido.
+![Detalhes do pedido com itens e entregas](../../img/telapedido/visualizar.png)
 
-## Pré-requisitos
+### Como cancelar um pedido
 
-⚠️ **Importante**: Antes de criar um pedido, você deve ter:  
-1\. **Fornecedores cadastrados** - Siga o manual de [Fornecedores](../../fornecedor/tutoriais-fornecedor/)  
-2\. **Contratos ativos** - Siga o manual de [Contratos](../../contrato/tutoriais-contrato/)  
-3\. **Empenhos disponíveis** - Siga o manual de [Empenhos](../../empenho/tutoriais-empenho/)
+1. Na listagem (menu **`⋮`**) ou nos detalhes do pedido, clique em **Cancelar pedido**.
+2. Informe o **motivo do cancelamento** (campo obrigatório) e confirme.
+3. O pedido é removido e todas as quantidades voltam imediatamente ao empenho de origem, com registro em **Auditoria**.
 
-## Como cadastrar um novo Pedido
+:::warning Quando o cancelamento é bloqueado
+Não é possível cancelar pedidos que já possuam **qualquer entrega** registrada ou **pagamento** lançado. Se houver apenas entregas (sem pagamento), estorne primeiro as entregas.
+:::
 
-1.  No menu clique em **Pedidos** → **Listar Pedidos**.
-2.  Clique no botão **Realizar Pedido**.
-    
-    [![Cadastro de Pedidos](../../img/telapedido/cadastro.png)](../../img/telapedido/cadastro.png)
-    
-3.  Na janela **Realizar Pedido** preencha os campos:
-    
-    *   **Data do Pedido** — data do pedido.
-    *   **Fornecedor** — selecione a empresa.
-    *   **Contrato** — selecione o número do contrato.
-    *   **Data do empenho** - data do empenho relacionado ao contrato
-    *   **Itens** — digite a quantidade que deseja de cada item.
-4.  Clique em **Salvar Pedido** para salvar. A janela será fechada e o registro aparecerá na tabela.
+## 3. Registrar ou estornar entregas
 
-## Como visualizar um pedido
+1. Abra os detalhes do pedido (`/visualizarPedido/:id`).
+2. Na seção de **Itens**, clique para **registrar entrega** no item desejado (`/registrarEntregaPedido/edit/:id`).
+3. Na tela **Registrar entrega**, informe:
+   - **Data da entrega**: data de **hoje ou anterior** (o sistema bloqueia datas futuras).
+   - **Quantidade entregue**: informe um valor positivo — **aceita decimais com vírgula ou ponto** (ex.: `2,5`), limitado à quantidade restante do item.
+4. Clique em **Salvar entrega**. O estoque do produto é atualizado automaticamente e a entrega aparece em **Entregas já registradas**.
 
-1.  Localize o pedido na tabela (use a pesquisa se necessário).
-2.  Clique em **Visualizar** na coluna de Ações da linha desejada.
-    
-    [![Visuzalizar Pedidos](../../img/telapedido/visualizar.png)](../../img/telapedido/visualizar.png)
-    
-3.  Você verá as informações.
-    
+![Tela de registro de entrega de item do pedido](../../img/telapedido/entrega.png)
 
-## Como registrar entrega
+:::info Estorno e travas de entrega
+- Enquanto o pedido **não estiver pago**, você pode estornar (excluir) uma entrega listada, desde que haja saldo suficiente em estoque para a reversão.
+- Quando o item atingir 100% entregue ou o pedido já estiver **pago**, o formulário de nova entrega fica bloqueado automaticamente.
+:::
 
-1.  Siga os passos de [Como visualizar um pedido](#como-visualizar-um-pedido)
-2.  Na tabela **Itens do Pedidos**, clique em **Editar** na coluna de Ações da linha desejada.
-    
-    [![Entrega](../../img/telapedido/editar.png)](../../img/telapedido/editar.png)
-    
-3.  Na página **Registrar Entrega de Pedido**, informe:
-    
-    *   **Data da Entrega** - Data em que os produtos foram recebidos.
-    *   **Quantidade Entregue** - Quantidade efetivamente recebida por item.
-    *   Clique em **Adicionar** - para salvar os dados.
-    
-    [![Entrega](../../img/telapedido/entrega.png)](../../img/telapedido/entrega.png)
-    
-4.  Clique em **Salvar Entregas** para confirmar o registro.
-    
-5.  **Atualização Automática do Status**:
-    
-    *   **Entregue**: Quando quantidade entregue = quantidade pedida
-    *   **Parcialmente Entregue**: Quando quantidade entregue < quantidade pedida
-    *   **Pendente**: Quando nenhuma quantidade foi entregue
-6.  **Validações**:
-    
-    *   Quantidade entregue não pode ser negativa
-    *   Data de entrega não pode ser futura
-    *   Sistema permite entregas parciais múltiplas
+## 4. Lançar pagamento (entrega total ou parcial)
 
-## Como filtrar pedidos
+1. No menu lateral, clique em **Financeiro → Pagamento de Pedidos** (`/listarPedidosASerPago`).
+2. Utilize a busca, o botão **Filtros** (todos, pagos, pendentes) ou o filtro por período para localizar o pedido.
+3. Na linha do pedido com situação **Entregue** ou **Parcialmente entregue**, clique em **Pagar**.
 
-1.  Clique no menu de filtro **Filtrar Pedidos** para selecionar o tipo de pedido que deseja visualizar
-    
-    [![Filtros](../../img/telapedido/filtros.png)](../../img/telapedido/filtros.png)
-    
-    *   **Todos os Pedidos**: Visualização completa de todos os registros
-    *   **Sem Entrega**: Pedidos que ainda não receberam produtos
-    *   **Com Entrega**: Pedidos que já tiveram produtos recebidos
+![Listagem de pagamento de pedidos](../../img/telapedido/pagamentos.png)
 
-## Como realizar pagamentos
+4. No modal **Confirmar pagamento**:
+   - Revise os dados do pedido, a relação **Qtd. entregue / pedida** e o **Valor entregue a pagar** (sempre calculado sobre o que foi efetivamente entregue).
+   - Selecione a **Data do pagamento** (**hoje ou uma data anterior**; datas futuras são bloqueadas).
+   - Se a entrega for **parcial**, o modal exibirá o aviso indicando exatamente quantas unidades não entregues **voltarão automaticamente ao empenho**.
 
-1.  **Acessar**: **Pedidos** → **Pagamento de Pedidos**
-    
-    [![Menu](../../img/telapedido/menu.png)](../../img/telapedido/menu.png)
-    
-2.  Localize o pedido a ser pago na tabela (use a pesquisa se necessário).
-    
-    [![Pagamento](../../img/telapedido/pedidos_pagar.png)](../../img/telapedido/pedidos_pagar.png)
-    
-3.  Clique em **Pagar** na coluna de Ações da linha desejada.
-    
-    *   O pagamento somente poderá ser realizado caso o **status** do pedido esteja definido como **Entregue**.
-4.  Na janela **Confirmar Pagamento**, clique no botão **Confirmar Pagamento**.
+![Modal de confirmação de pagamento com data selecionável e aviso de entrega parcial](../../img/telapedido/modal-pagamento.png)
 
-### **Como filtrar os pagamentos por período**
+5. Clique em **Confirmar pagamento**.
 
-*   Selecione as datas e clique no botão **Filtrar por Data** [![Filtro Data Pagamento](../../img/telapedido/filtro_pagamento_data.png)](../../img/telapedido/filtro_pagamento_data.png)
+:::warning Atenção
+O lançamento de pagamento **não pode ser revertido**. Após confirmar, o botão da linha passa a exibir **Comprovante**.
+:::
 
-### **Como filtrar os pagamentos pelo menu de filtros**
+## 5. Relatório de pagamentos
 
-1.  Clique no menu de filtros e selecione a opção desejada para exibir os registros: [![Filtro Pagamento](../../img/telapedido/filtro_pagamento.png)](../../img/telapedido/filtro_pagamento.png)
-2.  **Visualização Específica**:
-    *   Todos os pagamentos
-    *   Pedidos com o pagamento realizado
-    *   Pedidos sem o pagamento
-
-### **Como gerar relatório**
-
-*   Clique no **botão Relatório de Pagamentos de Hoje** [![Relatório](../../img/telapedido/relatorio.png)](../../img/telapedido/relatorio.png)
-
-## Dicas Importantes
-
-### **Campos Obrigatórios**
-
-*   **Fornecedor**: Deve ter contrato ativo
-*   **Nota de Empenho**: Deve ter saldo disponível
-*   **Data de Entrega**: Deve ser futura
-*   **Pelo menos um item**: Com produto e quantidade
-
-### **Controle Automático de Estoque**
-
-*   **Entrada Automática**: Produtos são adicionados ao estoque quando entrega é registrada
-*   **Quantidade Acumulativa**: Sistema soma entregas parciais múltiplas
-*   **Rastreabilidade**: Mantém histórico completo de movimentações
-*   **Integração**: Estoque é atualizado automaticamente sem intervenção manual
-
-### **Controle Orçamentário Integrado**
-
-*   **Reserva Automática**: Valor comprometido no empenho ao criar pedido
-*   **Validação Prévia**: Sistema impede pedidos acima do saldo disponível
-*   **Atualização Simultânea**: Saldos atualizados em tempo real
-*   **Rastreamento Completo**: Valor empenhado vs utilizado vs pago
+Na tela **Pagamento de Pedidos**, clique em **Relatório de pagamentos de hoje** (canto superior direito) para gerar o relatório das liquidações registradas no dia atual.

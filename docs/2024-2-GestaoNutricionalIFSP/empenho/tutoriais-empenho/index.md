@@ -1,156 +1,100 @@
 ---
-title: "Empenhos"
+title: "Empenhos — Passo a Passo"
+sidebar_label: "Passo a Passo"
+sidebar_position: 2
 ---
 
-# Empenhos
+# Empenhos — Passo a Passo
 
-**Localização**: Menu principal → Empenhos
-
-* * *
-
-## Visão Geral
-
-Nesta tela você gerencia os empenhos da instituição: cadastrar, editar, visualizar, excluir e gerar relatórios. Os empenhos controlam o orçamento e recursos financeiros vinculados aos [Contratos](../../contrato/tutoriais-contrato/) e [Produtos](../../produto/tutoriais-produto/), garantindo controle adequado para os [Pedidos](../../pedido/tutoriais-pedido/).
-
-[![Tela de Empenhos Cadastrados](../../img/telaempenho/telaempenhos.png)](../../img/telaempenho/telaempenhos.png)
-
-## Ações principais (barra superior)
-
-*   **Novo Empenho** — abre a janela de cadastro.
-*   **Gerar Relatório** — gera um relatório da listagem atual.
-*   **Campo de pesquisa** (à direita) — pesquisa/filtra os registros por nota de empenho ou contrato.
+**Localização**: Menu lateral → **Fornecimento** → **Empenhos** (`/compras`)
 
 ## Pré-requisitos
 
-⚠️ **Importante**: Antes de criar um empenho, você deve ter:  
-1\. **Contratos cadastrados** — Siga o manual de [Contratos](../../contrato/tutoriais-contrato/)  
-2\. **Produtos cadastrados** — Siga o manual de [Produtos](../../produto/tutoriais-produto/)  
-3\. **Fornecedor cadastrado** — Siga o manual de [Fornecedor](../../fornecedor/tutoriais-fornecedor/)
+Antes de emitir um empenho, verifique se o **fornecedor**, os **produtos** e o **contrato** (com saldo disponível) já estão cadastrados.
 
-## Como cadastrar um novo Empenho
+## 1. Cadastrar um novo empenho
 
-1.  Clique no botão **Cadastrar Empenho** (barra superior).
-    
-    [![Cadastrar Empenhos](../../img/telaempenho/cadastro.png)](../../img/telaempenho/cadastro.png)
-    
-2.  Na janela **Novo Empenho** preencha os campos:
-    
-    *   **Nota de Empenho** — número oficial da nota de empenho.
-    *   **Contrato** — selecione o contrato vinculado no dropdown.
-    *   **Valor Empenhado** — montante total reservado orçamentariamente.
-    *   **Data de Emissão** — data de criação do empenho.
-    *   **Status** — selecione a situação (Ativo, Executado, Cancelado, Vencido).
-    *   **Produtos** — adicione os produtos incluídos no empenho.
-3.  Clique em **Salvar** para confirmar o cadastro.
-    
+1. Acesse **Fornecimento → Empenhos** e clique em **+ Cadastrar Empenho** *(ou clique em **+ Novo Empenho** diretamente na tela de visualização de um contrato)*.
+2. Preencha os campos do card **Informações do Empenho**:
+   - **Data do Empenho**: informe qualquer data desejada (não há trava pela vigência do contrato; o período contratual aparece abaixo apenas como referência).
+   - **Fornecedor**: todos os fornecedores com contrato cadastrado ficam disponíveis.
+   - **Contrato**: selecione o contrato desejado.
+   - **Número do Empenho**: informe o **ano (4 dígitos editáveis)** e o **sequencial (até 6 dígitos, completado com zeros à esquerda ao salvar)**, formando `AAAANEXXXXXX` (ex.: `2026NE000001` ou `2025NE000042`).
 
-## Como editar um registro
+![Tela de cadastro de novo empenho com ano editável](../../img/telaempenho/cadastro.png)
 
-1.  Localize o empenho na tabela (use a pesquisa se necessário).
-2.  Clique em **Editar** na coluna de Ações da linha desejada.
-    
-    [![Editar Empenhos](../../img/telaempenho/editar.png)](../../img/telaempenho/editar.png)
-    
-3.  A janela abrirá em modo de edição — altere os campos desejados e clique em **Salvar**.
-    
+3. Na tabela **Produtos Contratados**, informe as quantidades a empenhar em cada item (o sistema exibe o saldo físico disponível e atualiza o **Saldo Restante do Contrato** em tempo real).
+4. Clique em **Salvar Empenho**.
 
-## Como excluir um registro
+## 2. Visualizar detalhes e gerar PDF
 
-1.  Localize o empenho na tabela (use a pesquisa se necessário).
-2.  Clique em **Excluir** na coluna Ações da linha correspondente.
-    
-    [![Excluir Empenhos](../../img/telaempenho/excluir.png)](../../img/telaempenho/excluir.png)
-    
-3.  Confirme a exclusão clicando em **Excluir** no diálogo de confirmação.
-    
-4.  ⚠️ **Atenção**:
-    *   Não é possível excluir empenhos que possuem pedidos vinculados
-    *   Empenhos encerrados não podem ser excluídos
-    *   O sistema verificará automaticamente vínculos antes da exclusão
+1. Na listagem de empenhos, abra o menu **`⋮`** e clique em **Visualizar** (`/comprasView/:id`).
+2. A página mostra dados gerais, resumo financeiro, itens do empenho, **reforços vinculados** e permite exportar o relatório em **PDF**.
 
-## Como visualizar um empenho
+![Visualização detalhada do empenho](../../img/telaempenho/visualizar.png)
 
-1.  Localize o empenho na tabela (use a pesquisa se necessário).
-2.  Na lista, clique em **Visualizar** na coluna de Ações da linha desejada.
-    
-    [![Visualizar Empenhos](../../img/telaempenho/visualizar.png)](../../img/telaempenho/visualizar.png)
-    
-3.  Você será direcionado para a página de detalhes do empenho que mostra:
-    
-    *   **Informações Gerais**: Nota,fornecedor, valor, data, status.
-    *   **Produtos do Empenho**: Lista dos produtos
-4.  Na página de visualização você pode:
-    
-    *   **Gerar Relatório em PDF** para imprimir ou fazer o download.
-    
-    [![Visualizar Empenhos](../../img/telaempenho/relatorio.png)](../../img/telaempenho/relatorio.png)
-    
+## 3. Editar um empenho
 
-## Como encerrar um empenho
+1. No menu **`⋮`** de um empenho **Em andamento**, clique em **Editar** (`/comprasEdit/:id`).
+2. Ajuste número da nota (`AAAA` + `NE` + `6 dígitos`), data do empenho ou quantidades dos itens.
 
-⚠️ **Funcionalidade Principal**: Encerrar empenhos é uma operação crucial que finaliza o uso orçamentário.
+![Tela de edição de empenho](../../img/telaempenho/editar.png)
 
-1.  Localize o empenho na tabela (use a pesquisa se necessário).
-2.  Clique no botão **"Encerrar"** na coluna de Status da linha desejada.
-    
-    *   **Nota**: Se já estiver encerrado, aparecerá "Encerrado" (não clicável).
-    
-    [![Encerrar Empenho](../../img/telaempenho/encerrar.png)](../../img/telaempenho/encerrar.png)
-    
-3.  Na janela de confirmação que abrir, preencha os campos obrigatórios:
-    
-    *   **Número do Empenho Final** — digite exatamente 10 números (formato: XXXXNEXXXX)
-    *   **Data de Encerramento** — selecione a data oficial de encerramento
-4.  Clique em **"Confirmar Encerramento"**.
-5.  O sistema:
-    *   Alterará o status para "Encerrado"
-    *   Registrará a data e número final do empenho
-    *   Impedirá novas alterações no empenho
-    *   Caso haja saldo disponível, ele será transferido automaticamente para o novo empenho
+3. Clique em **Salvar** para aplicar as alterações.
 
-**💡 Dicas para Encerramento**:  
-\- Verifique se todos os pedidos foram processados antes de encerrar  
-\- O número do empenho deve seguir o padrão - Data de encerramento não pode ser anterior à data de emissão  
-\- Após encerrado, o empenho não pode ser reaberto
+:::info Travas de integridade na edição
+- Empenhos **Encerrados** ficam em modo somente leitura.
+- A troca de **contrato** é bloqueada caso já existam **pedidos** ou **reforços** vinculados.
+- Não é possível remover um produto que possua pedidos nem reduzir sua quantidade abaixo do total já pedido.
+:::
 
-* * *
+## 4. Adicionar um reforço orçamentário
 
-## Dicas Importantes
+1. No menu **`⋮`** de um empenho **Em andamento**, clique na opção de **Reforço** (`/compras/:id/reforco`).
+2. O fornecedor, o contrato e a **Nota Vinculada (Pai)** vêm preenchidos automaticamente.
+3. Informe a **Data** e as quantidades adicionais para os produtos (respeitando os saldos físico e financeiro do contrato).
 
-### **Campos Obrigatórios**
+![Tela de cadastro de reforço orçamentário](../../img/telaempenho/reforco.png)
 
-*   **Nota de Empenho**: Deve ser única no sistema
-*   **Contrato vinculado**: Deve estar ativo e válido
-*   **Valor Empenhado**: Deve ser positivo e dentro do contrato
-*   **Data de Emissão**: Deve estar dentro da vigência do contrato
+4. Clique em **Salvar** para registrar o reforço.
 
-### **Controle Orçamentário**
+## 5. Encerrar um empenho
 
-*   **Valor Empenhado**: Montante total reservado
-*   **Valor Utilizado**: Consumido em pedidos realizados
-*   **Saldo Disponível**: Calculado automaticamente (Empenhado - Utilizado)
-*   **Status Controlado**: Ativo → Encerrado (processo irreversível)
+1. Na listagem (menu **`⋮`**) ou na visualização de um empenho **Em andamento**, clique em **Encerrar**.
+2. O modal **Encerrar Empenho** calcula automaticamente o saldo remanescente somando o **empenho original** e os **reforços ativos**.
 
-### **Processo de Encerramento**
+### Cenário A — Transferir saldo restante para um novo empenho
 
-*   **Encerramento Definitivo**: Operação que finaliza permanentemente o empenho
-*   **Data Consistente**: Encerramento posterior à data de emissão
-*   **Bloqueio Automático**: Após encerrado, impede novas modificações
+1. Mantenha selecionada a opção **Transferir saldo para um novo empenho**.
+2. Confira os produtos e saldos listados na tabela de migração.
+3. Informe o **Número do Novo Empenho** (`AAAA` + `NE` + `6 dígitos`, diferente da nota atual e de outras já cadastradas) e a **Data do Encerramento**.
+4. Clique em **Confirmar Encerramento**. O empenho atual (e seus reforços) serão fechados com o valor executado e um novo empenho será criado com a sobra.
 
-### **Boas Práticas**
+![Modal de encerramento com transferência de saldo](../../img/telaempenho/encerrar-transferir.png)
 
-*   Mantenha o status atualizado conforme execução
-*   Monitore o saldo disponível regularmente
-*   Vincule produtos específicos quando necessário
-*   Documente alterações orçamentárias
-*   **Encerre apenas quando apropriado**: Operação irreversível
+### Cenário B — Encerrar e devolver saldo ao contrato
 
-### **Validações do Sistema**
+1. Selecione a opção **Encerrar e devolver saldo ao contrato**.
+2. O campo de nova nota é ocultado automaticamente e a tabela exibe os saldos que voltarão ao contrato.
+3. Informe a **Data do Encerramento** e clique em **Encerrar e Devolver Saldo**.
+4. Nenhum novo empenho será criado — quantidades e valor não consumidos voltam imediatamente ao saldo disponível do contrato.
 
-*   Sistema impede exclusão quando há pedidos vinculados
-*   Valores utilizados são calculados automaticamente
-*   Status é atualizado conforme uso do saldo
-*   Validação de datas conforme vigência do contrato
-*   **Formato de número de empenho**: Validação automática do padrão
-*   **Encerramento irreversível**: Não permite reabertura após encerrado
-*   **Produtos vinculados**: Controle de produtos associados ao empenho
+![Modal de encerramento devolvendo saldo ao contrato](../../img/telaempenho/encerrar-devolver.png)
+
+### Cenário C — Empenho 100% consumido (saldo `R$ 0,00`)
+
+1. Quando não houver saldo restante, o modal informa que o empenho já foi totalmente consumido e **não solicita nova nota**.
+2. Informe apenas a **Data do Encerramento** e clique em **Confirmar Encerramento**.
+
+:::warning Operação irreversível
+Após encerrado, um empenho não pode ser reaberto, editado, reforçado nem usado em novos pedidos.
+:::
+
+## 6. Excluir um empenho ou reforço
+
+1. Abra o menu **`⋮`** na linha desejada e clique em **Excluir**.
+2. Confirme a exclusão no diálogo.
+
+:::warning Atenção
+A exclusão será bloqueada se houver qualquer **pedido** vinculado ao empenho ou aos seus reforços.
+:::

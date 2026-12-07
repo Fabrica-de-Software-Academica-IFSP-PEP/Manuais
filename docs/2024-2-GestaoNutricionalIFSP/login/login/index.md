@@ -1,40 +1,31 @@
 ---
-title: "Tela de Login"
+title: "Acesso ao Sistema — Visão Geral"
+sidebar_label: "Visão Geral"
+sidebar_position: 1
 ---
 
 # Tela de Login
 
 ## Visão Geral
 
-A tela de login é o ponto de entrada principal do Sistema de Gestão Nutricional (SGN). Com um design moderno e intuitivo, ela combina elementos visuais relacionados à nutrição com funcionalidades de segurança robustas.
+A tela de login (`/login`) é o ponto de entrada para os usuários autenticados do **Sistema de Gestão Nutricional (SGN)**. Todas as rotinas internas de gestão são protegidas por autenticação via token JWT — apenas as páginas de consulta pública de cardápio (`/cardapio-semanal` e `/cardapio-alunos/:id`) funcionam sem login.
 
-[![Tela de Login do SGN](../../img/telalogin/telalogin.png)](../../img/telalogin/telalogin.png)
+![Tela de login do SGN](../../img/telalogin/telalogin.png)
 
-## Características da Interface
+## Elementos da Interface
 
-### **Design Visual**
+- **Identidade visual**: logotipo **SGN** e imagem ilustrativa de alimentação saudável.
+- **Campo Prontuário**: identificação institucional do usuário cadastrado no sistema.
+- **Campo Senha**: senha de acesso, com opção **Mostrar Senha** para conferência durante a digitação.
+- **Botão Entrar**: valida as credenciais e redireciona para o dashboard (`/home`) ou para a rota protegida solicitada anteriormente.
+- **Link "Esqueceu a senha?"**: direciona para a página de recuperação por e-mail (`/forgot-password`).
 
-*   **Background atrativo**: Imagem de alta qualidade mostrando alimentos frescos e nutritivos (salmão, vegetais, nuts, azeite)
-*   **Identidade visual**: Logo SGN posicionado estrategicamente no canto superior direito
-*   **Paleta de cores**: Tons naturais que remetem à alimentação saudável e sustentabilidade
+## Controle de Sessão
 
-### **Área de Autenticação**
+- Se a sessão expirar ou o token deixar de ser válido, o SGN redireciona automaticamente para `/login` exibindo um aviso de sessão expirada.
+- Após o novo login, o usuário retorna para a tela inicial ou para a página que estava tentando acessar.
 
-O painel de login, localizado à direita da tela, possui:
-
-*   **Campo Prontuário**: Para inserção do número de identificação do usuário
-*   **Campo Senha**: Com opção de ocultar/mostrar senha através do checkbox "Mostrar Senha"
-*   **Botão Entrar**: Destacado em verde, seguindo a identidade visual do sistema
-*   **Link "Esqueceu a senha?"**: Para recuperação de credenciais
-
-## Tipos de Usuário
-
-### **Nutricionista**
-
-*   Acesso completo a todos os módulos
-*   Permissões para criar, editar e excluir registros
-*   Acesso a relatórios e dashboards avançados
-
-* * *
-
-**Dica:** Para uma experiência otimizada, use navegadores modernos como Chrome, Firefox ou Edge em suas versões mais recentes.
+:::tip Próximos passos
+- Veja o passo a passo em [Efetuar Login](../tutorial-login/index.md).
+- Caso tenha esquecido sua senha, siga [Recuperar Senha](../tutorial-recuperar-senha/index.md).
+:::
