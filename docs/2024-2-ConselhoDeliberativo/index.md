@@ -12,8 +12,8 @@ Este sistema foi desenvolvido para **modernizar, padronizar e agilizar** os proc
 
 ## Principais Benefícios
 
-- **Agilidade**: Criação rápida de atas pedagógicas e deliberativas, triagem regimental automática de estudantes, sugestões rápidas de pareceres, histórico de períodos anteriores e votação nominal em tempo real.
-- **Segurança**: Controle de acesso por perfil e por vínculo de modalidade/turma (nichos de atuação), além de validação e fechamento oficial com assinatura eletrônica.
+- **Agilidade**: Criação rápida de atas pedagógicas e deliberativas, triagem regimental automática de estudantes, sugestões rápidas de pareceres, histórico de períodos anteriores e apuração direta de votos pela CSP.
+- **Segurança**: Controle de acesso por perfil e por vínculo de modalidade/turma (nichos de atuação), além de validação e fechamento definitivo das atas.
 - **Padronização**: Uniformização de documentos institucionais: emissão oficial em **PDF** para atas pedagógicas e deliberativas, e geração da **Lista de Presença** em **DOCX** (para colher assinaturas dos presentes).
 - **Transparência e Histórico**: Rastreabilidade das deliberações e consulta centralizada no **Histórico de Atas** organizado por ano letivo, modalidade, curso e turma.
 
@@ -21,8 +21,8 @@ Este sistema foi desenvolvido para **modernizar, padronizar e agilizar** os proc
 
 O sistema atende dois perfis de usuários, cada um com suas respectivas responsabilidades:
 
-- **CSP (Coordenadoria Sociopedagógica)**: Administração completa do sistema, importação de dados do SUAP, criação e validação de atas, registro de pareceres pedagógicos/ETEP/NAPNE e condução das sessões de votação deliberativa.
-- **Docentes**: Preenchimento de considerações por área ou componente curricular, registro de pareceres individuais (considerações, encaminhamentos e recuperação paralela) e votação nominal nos conselhos deliberativos.
+- **CSP (Coordenadoria Sociopedagógica)**: Administração completa do sistema, importação de dados do SUAP, criação e validação de atas, registro de pareceres pedagógicos/ETEP/NAPNE, contagem de votos e definição da deliberação final.
+- **Docentes**: Preenchimento de considerações por área ou componente curricular, registro de pareceres individuais (considerações, encaminhamentos e recuperação paralela) e apontamentos sobre os discentes no conselho deliberativo.
 
 ## Como começar?
 

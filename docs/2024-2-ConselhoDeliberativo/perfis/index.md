@@ -12,8 +12,8 @@ O sistema de gestão de conselhos foi projetado com **dois perfis distintos** de
 
 | Perfil | Nível de Acesso | Principal Responsabilidade |
 |--------|-----------------|---------------------------|
-| **CSP** | Total | Administração completa do sistema, gestão de atas pedagógicas/deliberativas, parecer pedagógico e condução de votações |
-| **Docentes** | Focado por Nicho/Disciplina | Preenchimento de considerações da turma, pareceres individuais de discentes e votação nominal nos conselhos deliberativos |
+| **CSP** | Total | Administração completa do sistema, gestão de atas pedagógicas/deliberativas, parecer pedagógico, contagem de votos e deliberação final |
+| **Docentes** | Focado por Nicho/Disciplina | Preenchimento de considerações da turma, pareceres individuais de discentes e apontamentos no conselho deliberativo |
 
 ## Matriz de Permissões
 
@@ -28,11 +28,11 @@ O sistema de gestão de conselhos foi projetado com **dois perfis distintos** de
 | Exportar Resumo da Turma em Excel (`.xls`) | ✅ | ❌ |
 | Criar, travar edição e finalizar/validar atas (Pedagógicas e Deliberativas) | ✅ | ❌ |
 | Baixar Lista de Presença (`.docx`) das atas (Pedagógica e Deliberativa) | ✅ | ❌ |
-| Preencher informações iniciais da ata e Resumo CSP por área | ✅ | ❌ |
-| Selecionar discentes adicionais para a ata pedagógica | ✅ | ❌ |
+| Preencher informações iniciais da ata e Resumo CSP | ✅ | ❌ |
+| Selecionar discentes adicionais para a ata pedagógica | ✅ | ❌ *(Coordenador também pode)* |
 | Preencher Parecer Pedagógico (CSP) e registros ETEP / NAPNE | ✅ | ❌ |
-| Abrir/encerrar sessão de votação e definir Deliberação Final | ✅ | ❌ |
-| Votar nominalmente no Conselho Deliberativo | ❌ *(Monitora)* | ✅ |
+| Registrar contagem de votos e definir Deliberação Final | ✅ | ❌ |
+| Consultar apuração de votos e deliberação final no Conselho Deliberativo | ✅ | ✅ |
 | Preencher considerações da turma (por área no Integrado ou disciplina no CON/SUB) | ✅ | ✅ *(Pertinentes)* |
 | Preencher parecer individual do discente (Considerações, Encaminhamentos e Recuperação Paralela) | ✅ *(Visualiza todos)* | ✅ *(Pertinentes)* |
 | Visualizar Resumo da Turma (Consolidado e por Bimestre) | ✅ | ✅ *(Seus nichos)* |
@@ -47,7 +47,7 @@ Clique nos links abaixo para conhecer as responsabilidades específicas de cada 
 Perfil com **permissão administrativa total** das funcionalidades do sistema.
 
 ### [Docentes](./docentes)
-Responsáveis pelos apontamentos de suas disciplinas/áreas, pareceres individuais de discentes e votação no conselho deliberativo.
+Responsáveis pelos apontamentos de suas disciplinas/áreas, pareceres individuais de discentes e considerações no conselho deliberativo.
 
 ---
 

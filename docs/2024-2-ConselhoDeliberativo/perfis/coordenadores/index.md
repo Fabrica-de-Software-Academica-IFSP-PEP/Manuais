@@ -1,12 +1,12 @@
 ---
 title: Coordenadores
-description: Perfil intermediário com funcionalidades de docentes + edição de pareceres
+description: Perfil intermediário com funcionalidades de docentes + edição das considerações da coordenação
 tags: [coordenadores, gestão, pareceres]
 ---
 
 # Coordenadores
 
-Os coordenadores realizam o **mesmo papel que os docentes**, porém têm acesso adicional à **edição do campo de parecer do docente** nas atas das turmas que coordenam. Este é um perfil intermediário com responsabilidades ampliadas.
+Os coordenadores realizam o **mesmo papel que os docentes**, porém têm acesso adicional à edição do campo **"Considerações do Coordenador do Curso em relação a turma:"** nas atas das turmas pertencentes ao curso que coordenam, além de poderem selecionar discentes adicionais para o conselho. Este é um perfil intermediário com responsabilidades ampliadas.
 
 ## Responsabilidades Principais
 
@@ -39,10 +39,10 @@ Os coordenadores realizam o **mesmo papel que os docentes**, porém têm acesso 
    - Verificar preenchimento de atas
    - Manter dados atualizados
 
-## Campo de Parecer do Docente
+## Campo de Considerações do Coordenador
 
 ### O que é?
-O **parecer do coordenador** é um campo específico nas atas onde o coordenador pode:
+O campo **"Considerações do Coordenador do Curso em relação a turma:"** é um bloco específico no topo da ata onde o coordenador pode:
 - Registrar observações sobre o desempenho da turma
 - Documentar situações especiais
 - Fornecer contexto adicional para decisões

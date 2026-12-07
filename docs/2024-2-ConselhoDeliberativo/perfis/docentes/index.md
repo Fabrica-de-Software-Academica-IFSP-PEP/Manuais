@@ -1,12 +1,12 @@
 ---
 title: Docentes
-description: Perfil para professores com acesso a preenchimento de pareceres, votação deliberativa e acompanhamento de atas
+description: Perfil para professores com acesso a preenchimento de pareceres, apontamentos deliberativos e acompanhamento de atas
 tags: [docentes, professores, atas]
 ---
 
 # Docentes
 
-Os docentes são responsáveis por registrar as **considerações sobre a turma** (por área de conhecimento no Ensino Integrado ou por componente curricular nos Cursos CON/SUB), preencher os **pareceres individuais dos discentes em conselho** nas disciplinas que ministram e **votar nominalmente** nas sessões do **Conselho Deliberativo**.
+Os docentes são responsáveis por registrar as **considerações sobre a turma** (por área de conhecimento no Ensino Integrado ou por componente curricular nos Cursos CON/SUB), preencher os **pareceres individuais dos discentes em conselho** nas disciplinas que ministram e registrar suas **considerações sobre os estudantes** nas atas do **Conselho Deliberativo**.
 
 ## Responsabilidades Principais
 
@@ -30,11 +30,8 @@ Os docentes são responsáveis por registrar as **considerações sobre a turma*
   - Clicar no botão **Salvar Parecer** em cada componente preenchido.
 
 ### Atuação nas Atas Deliberativas
-- **Acompanhamento dos estudantes indicados**: Visualizar médias finais, faltas, frequência global, histórico de conselhos anteriores e os registros de ETEP, NAPNE e Parecer Pedagógico inseridos pela CSP.
-- **Votação Nominal em Tempo Real**: Quando a CSP abrir a sessão de votação (**Sessão de Votação Aberta**), selecionar o voto para cada estudante submetido ao conselho:
-  - **Ensino Integrado**: `Aprovado` ou `Retido`
-  - **Cursos CON/SUB**: `Aprovado`, `Retido` ou `Aprovado Parcialmente (Dependência)`
-  - Clicar em **Confirmar Voto** para registrar sua decisão em tempo real.
+- **Acompanhamento dos estudantes indicados**: Visualizar médias finais, faltas, frequência global, histórico de conselhos anteriores e os registros de ETEP, NAPNE, Parecer Pedagógico e apuração da votação inseridos pela CSP.
+- **Considerações do Professor**: Registrar apontamentos sobre o discente em cada componente curricular que leciona (com opção de copiar textos do histórico das atas pedagógicas anteriores) e clicar em **Salvar Considerações**.
 
 ## Onde Encontrar Informações
 
