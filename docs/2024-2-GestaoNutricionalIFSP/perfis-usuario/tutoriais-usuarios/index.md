@@ -1,6 +1,6 @@
 ---
 title: "Usuários e Auditoria"
-sidebar_label: "Usuários e Auditoria"
+sidebar_label: "Guia Completo"
 sidebar_position: 1
 ---
 
@@ -14,7 +14,9 @@ O grupo **Administração** reúne o gerenciamento de contas de **nutricionistas
 
 Todos os usuários autenticados compartilham acesso completo aos módulos operacionais do SGN.
 
-## 1. Gestão de Usuários (`/usuarios`)
+## 1. Gestão de Usuários
+
+**Rota**: `/usuarios`
 
 ![Listagem de usuários cadastrados](../../img/telausuario/telausuarios.png)
 
@@ -50,12 +52,14 @@ Todos os usuários autenticados compartilham acesso completo aos módulos operac
 1. Localize o usuário na tabela.
 2. Abra o menu **`⋮`** na coluna **Ações** e clique em **Editar** (`/usuarios/edit/:id`) ou **Excluir**.
 
-:::warning Regras e bloqueios
+:::warning[Regras e bloqueios]
 - **Prontuário e e-mail únicos**: o sistema bloqueia cadastros duplicados.
 - **Autoexclusão bloqueada**: não é possível excluir a própria conta atualmente logada.
 :::
 
-## 2. Alterar a própria senha (`/change-password`)
+## 2. Alterar a própria senha
+
+**Rota**: `/change-password`
 
 1. Clique no seu nome/avatar no canto superior direito da tela.
 2. Selecione **Alterar senha**.
@@ -65,7 +69,9 @@ Todos os usuários autenticados compartilham acesso completo aos módulos operac
 
 *(Caso tenha esquecido a senha antes de entrar no sistema, siga o guia [Recuperar Senha](../../login/tutorial-recuperar-senha/index.md).)*
 
-## 3. Auditoria — Histórico de Atividades (`/atividades`)
+## 3. Auditoria — Histórico de Atividades
+
+**Rota**: `/atividades`
 
 Em **Administração → Auditoria**, é possível consultar o histórico paginado de operações registradas pelo sistema, incluindo cancelamentos de pedidos com motivo e **estornos automáticos de saldo em pagamentos parciais**.
 

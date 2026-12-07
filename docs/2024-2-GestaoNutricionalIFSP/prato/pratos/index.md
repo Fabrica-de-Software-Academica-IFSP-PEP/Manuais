@@ -45,6 +45,6 @@ O resumo consolida **Energia (`kcal`)**, **Carboidratos (`g`)**, **Proteínas (`
 - **Quantidades válidas**: não aceita valores negativos para os ingredientes (`min = 0`).
 - **Exclusão protegida**: não é possível excluir um prato que esteja vinculado a um **cardápio**.
 
-:::tip Guia prático
+:::tip[Guia prático]
 Consulte o [Passo a Passo de Pratos](../tutoriais-prato/index.md) para criar, editar, visualizar e exportar receitas em PDF.
 :::

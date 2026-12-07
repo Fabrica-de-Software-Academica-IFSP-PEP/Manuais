@@ -60,6 +60,6 @@ Encerrar um empenho fecha **o empenho original e todos os seus reforços vincula
 - **Edição com vínculos**: não é permitido trocar o contrato se houver pedidos ou reforços vinculados, nem remover item com pedido ou reduzir a quantidade abaixo do total já pedido.
 - **Exclusão protegida**: um empenho ou reforço não pode ser excluído se houver qualquer pedido vinculado a ele.
 
-:::tip Guia prático
+:::tip[Guia prático]
 Veja as telas e instruções detalhadas em [Empenhos — Passo a Passo](../tutoriais-empenho/index.md).
 :::

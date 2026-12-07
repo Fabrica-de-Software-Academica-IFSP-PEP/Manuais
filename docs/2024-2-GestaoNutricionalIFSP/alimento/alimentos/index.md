@@ -38,6 +38,6 @@ O módulo de **Alimentos** mantém a base de dados nutricional usada como matér
 - **Nutrientes vinculados**: macro e micronutrientes informados são associados à tabela de composição do alimento para cálculo nos pratos.
 - **Exclusão protegida**: não é possível excluir um alimento que esteja sendo usado como ingrediente em algum **prato**.
 
-:::tip Guia prático
+:::tip[Guia prático]
 Veja como cadastrar, editar, visualizar e excluir alimentos em [Alimentos — Passo a Passo](../tutoriais-alimento/index.md).
 :::

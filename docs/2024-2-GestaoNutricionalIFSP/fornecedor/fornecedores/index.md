@@ -44,6 +44,6 @@ Cada fornecedor reúne:
 - **Validação de CNPJ**: aplica máscara `XX.XXX.XXX/XXXX-XX`, verifica dígitos verificadores e impede duplicidade.
 - **Integridade referencial**: não é possível excluir um fornecedor que possua **contratos** vinculados.
 
-:::tip Guia prático
+:::tip[Guia prático]
 Consulte o [Passo a Passo de Fornecedores](../tutoriais-fornecedor/index.md) para cadastrar, visualizar, editar ou excluir registros.
 :::

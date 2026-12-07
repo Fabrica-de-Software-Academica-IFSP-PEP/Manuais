@@ -25,7 +25,7 @@ A tela de login (`/login`) é o ponto de entrada para os usuários autenticados 
 - Se a sessão expirar ou o token deixar de ser válido, o SGN redireciona automaticamente para `/login` exibindo um aviso de sessão expirada.
 - Após o novo login, o usuário retorna para a tela inicial ou para a página que estava tentando acessar.
 
-:::tip Próximos passos
+:::tip[Próximos passos]
 - Veja o passo a passo em [Efetuar Login](../tutorial-login/index.md).
 - Caso tenha esquecido sua senha, siga [Recuperar Senha](../tutorial-recuperar-senha/index.md).
 :::

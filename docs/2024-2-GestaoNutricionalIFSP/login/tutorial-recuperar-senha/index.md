@@ -29,7 +29,7 @@ Use este procedimento quando não lembrar sua senha de acesso ao **SGN**.
 2. Caso não encontre a mensagem em alguns minutos, verifique as pastas de **Spam** ou **Lixo Eletrônico**.
 3. Siga as instruções recebidas no e-mail para concluir o acesso e, em seguida, redefina sua senha pelo menu do usuário (**Alterar senha**).
 
-:::warning Importante
+:::warning[Importante]
 - O campo da tela de recuperação solicita o **e-mail cadastrado** (não o prontuário).
 - Caso o e-mail da sua conta esteja desatualizado ou não receba a mensagem, solicite a atualização a outro nutricionista com acesso ao módulo [Usuários](../../perfis-usuario/tutoriais-usuarios/index.md).
 :::

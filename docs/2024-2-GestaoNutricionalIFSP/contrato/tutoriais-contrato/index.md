@@ -51,7 +51,7 @@ Na edição de contrato (`/contratos/aditar/:id`), você pode prorrogar a vigên
 4. Acompanhe o indicador do **Limite Legal (+25%)** no resumo do formulário.
 5. Clique em **Atualizar Contrato**. A alteração ficará registrada na aba **Histórico de Aditivos**.
 
-:::warning Restrições ao aditar
+:::warning[Restrições ao aditar]
 - O novo valor total dos produtos não pode ultrapassar **25% de acréscimo** sobre o valor inicial do contrato.
 - Não é possível reduzir a quantidade de um item abaixo do total já **empenhado**, nem remover itens que já possuam empenho vinculado.
 :::
@@ -69,6 +69,6 @@ Na edição de contrato (`/contratos/aditar/:id`), você pode prorrogar a vigên
 1. No menu **`⋮`** da linha do contrato, clique em **Excluir**.
 2. Confirme a ação no diálogo de segurança.
 
-:::warning Atenção
+:::warning[Atenção]
 A exclusão é bloqueada automaticamente se qualquer produto do contrato já estiver vinculado a um **empenho**.
 :::

@@ -39,6 +39,6 @@ sidebar_position: 2
 1. Abra o menu **`⋮`** na linha correspondente e clique em **Excluir**.
 2. Confirme a remoção na janela de confirmação.
 
-:::warning Atenção
+:::warning[Atenção]
 O sistema impede a exclusão de alimentos vinculados a um ou mais **pratos**. Remova primeiro o ingrediente dos pratos relacionados caso precise excluí-lo.
 :::

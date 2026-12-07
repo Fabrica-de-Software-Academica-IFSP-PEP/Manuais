@@ -37,6 +37,6 @@ Use o **menu lateral à esquerda** para acessar cada módulo na ordem do fluxo o
 - **Visão Geral**: objetivo, colunas exibidas, filtros, regras de negócio e integrações.
 - **Passo a Passo**: instruções objetivas com capturas de tela atualizadas da interface.
 
-:::tip Dica
+:::tip[Dica]
 Dentro do próprio SGN, você pode abrir este manual a qualquer momento pelo atalho **Manual do Usuário** no rodapé da barra lateral ou pelo ícone de livro no canto superior direito.
 :::

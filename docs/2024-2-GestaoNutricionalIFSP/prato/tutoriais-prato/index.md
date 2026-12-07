@@ -46,7 +46,7 @@ Antes de montar um prato, os ingredientes utilizados precisam existir no módulo
 1. Abra o menu **`⋮`** na linha desejada e clique em **Excluir**.
 2. Confirme a exclusão no diálogo.
 
-:::warning Atenção
+:::warning[Atenção]
 Pratos vinculados a algum **cardápio** não podem ser excluídos até que sejam desvinculados.
 :::
 

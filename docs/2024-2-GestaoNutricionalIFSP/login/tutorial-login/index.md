@@ -31,6 +31,6 @@ Este guia mostra como acessar o **Sistema de Gestão Nutricional (SGN)** com sua
 2. Se as credenciais estiverem corretas, o sistema abrirá a tela **Início** (`/home`).
 3. Em caso de prontuário ou senha incorretos, uma notificação de erro será exibida no topo da tela.
 
-:::info Alterar senha após o login
+:::info[Alterar senha após o login]
 Depois de entrar, você pode trocar sua senha a qualquer momento clicando no seu nome no canto superior direito e escolhendo **Alterar senha** (`/change-password`). Veja mais em [Usuários e Auditoria](../../perfis-usuario/tutoriais-usuarios/index.md).
 :::

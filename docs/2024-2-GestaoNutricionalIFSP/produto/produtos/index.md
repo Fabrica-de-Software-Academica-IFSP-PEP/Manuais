@@ -47,6 +47,6 @@ O módulo de **Produtos e Estoque** controla os insumos adquiridos via [Contrato
 - **Filtros de relatório**: a data final não pode ser anterior à data inicial.
 - **Exclusão protegida**: produtos vinculados a contratos/pedidos não podem ser excluídos.
 
-:::tip Guia prático
+:::tip[Guia prático]
 Veja o passo a passo completo em [Produtos e Estoque — Passo a Passo](../tutoriais-produto/index.md).
 :::

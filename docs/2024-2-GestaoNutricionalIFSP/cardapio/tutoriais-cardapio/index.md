@@ -59,6 +59,6 @@ Certifique-se de possuir [Alimentos](../../alimento/tutoriais-alimento/index.md)
 
 ![Página pública do cardápio semanal](../../img/telacardapio/semanal-publico.png)
 
-:::info Relatórios de cardápios
+:::info[Relatórios de cardápios]
 O sistema também oferece rotas de relatórios para consulta e impressão de cardápios por período (versão simples e detalhada), respeitando o intervalo de datas selecionado.
 :::

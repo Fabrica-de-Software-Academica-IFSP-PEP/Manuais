@@ -42,7 +42,7 @@ Antes de emitir um empenho, verifique se o **fornecedor**, os **produtos** e o *
 
 3. Clique em **Salvar** para aplicar as alterações.
 
-:::info Travas de integridade na edição
+:::info[Travas de integridade na edição]
 - Empenhos **Encerrados** ficam em modo somente leitura.
 - A troca de **contrato** é bloqueada caso já existam **pedidos** ou **reforços** vinculados.
 - Não é possível remover um produto que possua pedidos nem reduzir sua quantidade abaixo do total já pedido.
@@ -86,7 +86,7 @@ Antes de emitir um empenho, verifique se o **fornecedor**, os **produtos** e o *
 1. Quando não houver saldo restante, o modal informa que o empenho já foi totalmente consumido e **não solicita nova nota**.
 2. Informe apenas a **Data do Encerramento** e clique em **Confirmar Encerramento**.
 
-:::warning Operação irreversível
+:::warning[Operação irreversível]
 Após encerrado, um empenho não pode ser reaberto, editado, reforçado nem usado em novos pedidos.
 :::
 
@@ -95,6 +95,6 @@ Após encerrado, um empenho não pode ser reaberto, editado, reforçado nem usad
 1. Abra o menu **`⋮`** na linha desejada e clique em **Excluir**.
 2. Confirme a exclusão no diálogo.
 
-:::warning Atenção
+:::warning[Atenção]
 A exclusão será bloqueada se houver qualquer **pedido** vinculado ao empenho ou aos seus reforços.
 :::

@@ -16,7 +16,9 @@ O módulo **Financeiro** concentra todo o ciclo operacional de aquisição a par
 
 ## Telas do Módulo
 
-### 1. Pedidos Realizados (`/listarPedidosRealizados`)
+### 1. Pedidos Realizados
+
+**Rota**: `/listarPedidosRealizados`
 
 | Coluna | Descrição |
 | :--- | :--- |
@@ -30,7 +32,9 @@ O módulo **Financeiro** concentra todo o ciclo operacional de aquisição a par
 
 Permite busca em tempo real e botão **Filtros** (por status e período de datas).
 
-### 2. Pagamento de Pedidos (`/listarPedidosASerPago`)
+### 2. Pagamento de Pedidos
+
+**Rota**: `/listarPedidosASerPago`
 
 Exibe cartões de resumo (**A pagar**, **Pagos hoje** e **Aguardando entrega**), filtros por situação/período, emissão de **Relatório de pagamentos de hoje** e tabela com ações **Pagar** e **Comprovante**.
 
@@ -71,6 +75,6 @@ Exibe cartões de resumo (**A pagar**, **Pagos hoje** e **Aguardando entrega**),
 - **Data do pagamento**: pode ser escolhida no modal de confirmação (**hoje ou qualquer data anterior**); **datas futuras são bloqueadas**.
 - **Irreversível**: após pago, o pedido passa a **Finalizado / Pago** e não aceita novas entregas, estorno de entregas nem cancelamento do pagamento.
 
-:::tip Guia prático
+:::tip[Guia prático]
 Siga todas as etapas ilustradas em [Pedidos e Pagamentos — Passo a Passo](../tutoriais-pedido/index.md).
 :::

@@ -24,7 +24,7 @@ sidebar_position: 2
 2. Abra o menu **`⋮`** na coluna **Ações** e escolha **Editar** ou **Excluir**.
 3. Ao excluir, confirme no diálogo apresentado.
 
-:::warning Atenção
+:::warning[Atenção]
 Produtos vinculados a contratos ou pedidos não podem ser excluídos.
 :::
 

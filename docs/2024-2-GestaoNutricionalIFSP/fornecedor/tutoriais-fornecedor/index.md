@@ -21,7 +21,7 @@ sidebar_position: 2
 
 4. Clique em **Cadastrar** (ou **Salvar**) para concluir. O fornecedor passará a aparecer na listagem e ficará disponível ao criar novos contratos.
 
-:::info Máscaras e validação
+:::info[Máscaras e validação]
 - **CNPJ**: 14 dígitos (`XX.XXX.XXX/XXXX-XX`), com validação automática dos dígitos verificadores e verificação de duplicidade.
 - **CEP e telefones**: formatados automaticamente durante a digitação.
 :::
@@ -48,6 +48,6 @@ sidebar_position: 2
 1. Abra o menu de ações (**`⋮`**) na linha correspondente e clique em **Excluir**.
 2. Confirme a remoção na janela de confirmação.
 
-:::warning Atenção
+:::warning[Atenção]
 Não é possível excluir fornecedores que possuam **contratos** vinculados. A exclusão é definitiva e não pode ser desfeita.
 :::

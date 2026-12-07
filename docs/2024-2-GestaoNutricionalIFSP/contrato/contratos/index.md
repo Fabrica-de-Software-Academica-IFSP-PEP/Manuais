@@ -59,6 +59,6 @@ Ao visualizar um contrato (`/contratos/view/:id`), o sistema exibe um painel com
 - **Exclusão protegida**: contratos que possuam empenhos vinculados não podem ser excluídos.
 - **Cálculo de saldo canônico**: `Saldo Disponível = Valor do Contrato - Soma de Empenhos e Reforços não cancelados`. Quando um empenho é encerrado com devolução de saldo ao contrato, o valor e as quantidades voltam imediatamente a ficar disponíveis.
 
-:::info Relatório por período
+:::info[Relatório por período]
 No filtro por período do relatório de contratos, a data final não pode ser anterior à inicial, e o relatório retorna os contratos cuja vigência esteja totalmente contida no intervalo escolhido (`data_inicio >= início` e `data_fim <= fim`).
 :::

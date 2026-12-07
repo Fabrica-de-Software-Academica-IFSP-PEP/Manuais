@@ -30,7 +30,7 @@ Logo abaixo do cabeçalho, o cartão **Cardápio do Dia** (com ícone de estrela
 
 Todas as ações de cada item ficam consolidadas no menu de **três pontos (`⋮`)**: visualizar, editar, clonar, definir como cardápio do dia e excluir.
 
-:::info Remoção do botão "Compartilhar"
+:::info[Remoção do botão "Compartilhar"]
 O antigo botão **Compartilhar** foi removido da tela de cardápios. Para divulgação aos alunos, basta disponibilizar diretamente o endereço público **`/cardapio-semanal`**.
 :::
 
@@ -40,7 +40,9 @@ Em **Alimentação → Calendário** (`/cardapio/calendario`), é possível nave
 
 ![Calendário mensal de cardápios](../../img/telacardapio/calendario.png)
 
-## Consulta Pública para Alunos (`/cardapio-semanal`)
+## Consulta Pública para Alunos
+
+**Rota**: `/cardapio-semanal`
 
 A rota **`/cardapio-semanal`** é **pública (não exige login)** e consome um endpoint somente leitura (`GET /cardapio-semanal-publico`), permitindo que estudantes e servidores consultem as refeições planejadas da semana sem redirecionamento para a tela de login.
 
@@ -54,6 +56,6 @@ A rota **`/cardapio-semanal`** é **pública (não exige login)** e consome um e
 - **Cálculo nutricional**: os totais energéticos e nutricionais refletem os pratos vinculados às refeições do cardápio.
 - **Identidade visual**: todas as ações seguem a paleta verde padrão do SGN, sem duplicação de botões na tabela.
 
-:::tip Guia prático
+:::tip[Guia prático]
 Veja todas as operações detalhadas em [Cardápios — Passo a Passo](../tutoriais-cardapio/index.md).
 :::

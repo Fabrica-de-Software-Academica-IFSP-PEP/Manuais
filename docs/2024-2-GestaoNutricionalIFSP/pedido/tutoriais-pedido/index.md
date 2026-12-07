@@ -34,7 +34,7 @@ sidebar_position: 2
 2. Informe o **motivo do cancelamento** (campo obrigatório) e confirme.
 3. O pedido é removido e todas as quantidades voltam imediatamente ao empenho de origem, com registro em **Auditoria**.
 
-:::warning Quando o cancelamento é bloqueado
+:::warning[Quando o cancelamento é bloqueado]
 Não é possível cancelar pedidos que já possuam **qualquer entrega** registrada ou **pagamento** lançado. Se houver apenas entregas (sem pagamento), estorne primeiro as entregas.
 :::
 
@@ -49,7 +49,7 @@ Não é possível cancelar pedidos que já possuam **qualquer entrega** registra
 
 ![Tela de registro de entrega de item do pedido](../../img/telapedido/entrega.png)
 
-:::info Estorno e travas de entrega
+:::info[Estorno e travas de entrega]
 - Enquanto o pedido **não estiver pago**, você pode estornar (excluir) uma entrega listada, desde que haja saldo suficiente em estoque para a reversão.
 - Quando o item atingir 100% entregue ou o pedido já estiver **pago**, o formulário de nova entrega fica bloqueado automaticamente.
 :::
@@ -71,7 +71,7 @@ Não é possível cancelar pedidos que já possuam **qualquer entrega** registra
 
 5. Clique em **Confirmar pagamento**.
 
-:::warning Atenção
+:::warning[Atenção]
 O lançamento de pagamento **não pode ser revertido**. Após confirmar, o botão da linha passa a exibir **Comprovante**.
 :::
 
