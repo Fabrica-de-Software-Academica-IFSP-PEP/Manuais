@@ -8,14 +8,14 @@ tags: [treinamento, coordenadores, pareceres, edição]
 
 Esta seção é um complemento ao [Treinamento para Docentes](../docentes/) e aborda funcionalidades específicas para coordenadores de curso no sistema de gestão de atas do Conselho Deliberativo e Pedagógico do IFSP de Presidente Epitácio.
 
-## Funcionalidade Adicional: Campo de Parecer do Coordenador
+## Funcionalidade Adicional: Considerações do Coordenador do Curso
 
-O **campo de parecer do coordenador** é um campo específico nas atas que permite ao coordenador adicionar observações e pareceres sobre a turma que coordena. Este campo é editável apenas por usuários com a função de coordenador.
+O campo **"Considerações do Coordenador do Curso em relação a turma:"** aparece em um bloco específico no topo da 1ª etapa da ata e permite ao coordenador registrar observações gerais sobre a turma do curso que coordena. Este campo é editável apenas pelo coordenador do curso e pela CSP.
 
 ### Como Preencher
 1. **Acesse a ata** da turma que você coordena
-2. **Digite** suas observações no campo **"Considerações do Coordenador do Curso em relação a turma"**
-3. Clique no botão **"Salvar Informações Iniciais"** logo abaixo do bloco para gravar as alterações
+2. **Digite** suas observações no campo **"Considerações do Coordenador do Curso em relação a turma:"**
+3. Clique no botão **"Salvar Considerações do Coordenador"** logo abaixo do campo para gravar as alterações
 
 <img
   src="/Manuais/2024-2-ConselhoDeliberativo/assets/images/coordenador-ata.png"

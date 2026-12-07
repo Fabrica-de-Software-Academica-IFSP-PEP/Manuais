@@ -40,13 +40,14 @@ A Ata Pedagógica é organizada em **duas etapas** navegáveis pelos botões **A
 
 ### 1ª Etapa: Contexto da Turma
 
-1. **Informações Iniciais**:
-   - **Considerações do Coordenador do Curso**
+1. **Informações Iniciais e Resumo CSP**:
+   - **Considerações do Coordenador do Curso** (bloco próprio com botão **"Salvar Considerações do Coordenador"**)
    - **Representante(s) de turma presente(s)** e suas **Considerações** (exclusivo CSP)
    - **Representante(s) de pais/responsáveis presente(s)** e suas **Considerações** (exclusivo CSP)
-   - Após preencher, clique no botão **"Salvar Informações Iniciais"**.
+   - Após preencher os representantes, clique no botão **"Salvar Informações Iniciais"**.
+   - **Resumo CSP**: bloco único exclusivo da CSP para síntese geral sobre a turma, com botão **"Salvar Resumo CSP"**.
 2. **Considerações por Área ou Componente Curricular**:
-   - **No Ensino Integrado**: Os campos são divididos nas 4 grandes áreas (*Matemática e Ciências da Natureza*, *Ciências Humanas*, *Linguagens* e *Disciplinas Técnicas e Projeto Integrador*). Em cada área, a CSP pode preencher o **Resumo CSP**, revisar as **Considerações dos Professores**, selecionar/ajustar o docente **Relator** e clicar no botão **"Salvar"** daquela área.
+   - **No Ensino Integrado**: Os campos são divididos nas 4 grandes áreas (*Matemática e Ciências da Natureza*, *Ciências Humanas*, *Linguagens* e *Disciplinas Técnicas e Projeto Integrador*). Em cada área, é possível revisar/editar as **Considerações dos Professores**, selecionar/ajustar o docente **Relator** e clicar no botão **"Salvar"** daquela área.
    - **Nos Cursos CON/SUB**: Os campos são listados individualmente por componente curricular, cada um com seu botão **"Salvar"**.
 3. **Seleção de Discentes em Conselho**:
    - **Triagem Automática**: O sistema inclui automaticamente os discentes que se enquadram nos critérios de conselho (no Integrado: média de área `< 6,0` ou média de disciplina `< 4,0`, exceto optativas; no CON/SUB: média global `< 6,0` ou componente `< 4,0`). Esses alunos aparecem identificados com a tag **`Automático`** e **não podem ser removidos**.
@@ -91,7 +92,7 @@ Ao clicar em **"Avançar"**, você acessa a listagem detalhada dos discentes em 
 
 ---
 
-## 3. Ata Deliberativa (Conselho Deliberativo e Votação em Tempo Real)
+## 3. Ata Deliberativa (Conselho Deliberativo)
 
 Ao abrir uma **Ata Deliberativa** (4º Bimestre no Integrado ou Semestral no CON/SUB), o sistema direciona para a interface especializada do Conselho Deliberativo:
 
@@ -109,18 +110,19 @@ Para cada estudante submetido ao conselho, o card apresenta:
 - **Registros ETEP e Registros NAPNE**: Campos de autoria exclusiva da CSP.
 - **Parecer Pedagógico do Conselho**: Relato fundamentado da CSP norteando a análise do conselho.
 
-### Condução da Sessão de Votação Nominal em Tempo Real
-1. **Abrir Votação**: No topo da página, clique no botão verde **"Abrir Votação"**. O status mudará para **Sessão de Votação Aberta** com sincronização em tempo real (`Tempo Real Ativo`).
-2. **Acompanhamento dos Votos**: Os docentes da turma verão os botões de voto em suas telas e registrarão seus votos nominalmente. **A equipe CSP não vota**, apenas acompanha em tempo real o placar consolidado (*Votantes*, *Aprovados*, *Retidos* e, no CON/SUB, *Parcial*) e o quadro de membros participantes.
-3. **Encerrar Votação**: Quando todos os docentes tiverem votado, clique no botão vermelho **"Encerrar Votação"**.
-4. **Deliberação Final e Dependências**:
-   - Ao encerrar a votação, o sistema **pré-seleciona automaticamente a Deliberação Final** com base na maioria dos votos dos docentes (*Aprovado pelo Conselho / no Módulo*, *Aprovado Parcialmente com Dependência* ou *Retido*).
+### Registro da Contagem de Votos e Deliberação Final pela CSP
+1. **Contagem de Votos (Registro CSP)**: No bloco destacado em verde do card de cada estudante, informe diretamente a quantidade de votos apurados na reunião:
+   - **Votos — Aprovado pelo Conselho** (Integrado) / **Votos — Aprovado** (CON/SUB)
+   - **Votos — Aprovado com Dependência** *(apenas CON/SUB)*
+   - **Votos — Retido**
+   - O sistema soma automaticamente o **Total de votantes** e exibe o placar consolidado no cabeçalho do estudante.
+2. **Deliberação Final e Dependências**:
+   - Conforme os votos informados, o sistema **sugere automaticamente a Deliberação Final** (*Aprovado pelo Conselho / no Semestre*, *Aprovado Parcialmente com Dependência* ou *Retido*). Caso haja empate, um aviso amarelo será exibido para que a CSP selecione o resultado manualmente.
    - Nos cursos CON/SUB, caso o resultado seja **Aprovado Parcialmente**, o campo **Disciplinas em Dependência** é exibido com o botão **"Sugerir reprovações"** para preenchimento rápido das siglas reprovadas.
    - Revise os dados e clique em **"Salvar Parecer e Deliberação"** no card do aluno.
 
-### Validação Oficial, Assinaturas Eletrônicas e Exportação
-- Ao concluir a deliberação de todos os estudantes, clique no botão **"Finalizar Ata"** no topo da página.
-- Todos os membros participantes passam a constar como **Assinado** no quadro de **Membros Participantes e Assinaturas Eletrônicas**, e o documento é bloqueado permanentemente.
+### Finalização Oficial e Exportação
+- Ao concluir a deliberação de todos os estudantes, clique no botão **"Finalizar Ata"** no topo da página para validar e bloquear permanentemente o documento.
 - Utilize o botão **"Ver PDF"** no topo da ata deliberativa para visualizar e baixar o documento oficial em PDF.
 - Caso seja necessário colher assinaturas físicas complementares dos membros presentes, clique em **"Lista de Presença"** (exclusivo da CSP) para baixar o arquivo Word (`.docx`). *(O botão de download da ata em DOCX não existe mais no sistema, sendo o PDF o formato oficial).*
 

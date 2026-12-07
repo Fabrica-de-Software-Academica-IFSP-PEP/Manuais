@@ -71,16 +71,15 @@ Nesta tela são listados os estudantes encaminhados ao conselho (com legenda de 
 
 ---
 
-## 3. Participando e Votando nas Atas Deliberativas
+## 3. Participando das Atas Deliberativas
 
 Nas reuniões de **Conselho Deliberativo** (4º Bimestre no Integrado; 1º e 2º Semestre no CON/SUB):
 
-1. Ao abrir a ata deliberativa, você visualizará os estudantes submetidos à deliberação regimental, suas notas finais, frequência global, histórico de conselhos anteriores e os pareceres do ETEP, NAPNE e CSP.
-2. Aguarde a CSP iniciar a sessão de votação (o indicador no topo mudará para **"Sessão de Votação Aberta"** e **"Tempo Real Ativo"**).
-3. No card de cada estudante, localize o painel **"Seu Voto neste Discente"**, selecione uma das opções:
-   - **Ensino Integrado**: `Aprovado` ou `Retido`
-   - **Cursos CON/SUB**: `Aprovado`, `Retido` ou `Aprovado Parcialmente (Dependência)`
-4. Clique no botão **"Confirmar Voto"**. Seu voto será contabilizado imediatamente no placar da reunião e seu status no quadro de **Membros Participantes** mudará para **Votou**.
+1. Ao abrir a ata deliberativa, você visualizará os estudantes submetidos à deliberação regimental, suas médias finais/acumuladas, faltas, frequência global e o resumo de conselhos anteriores.
+2. No bloco **"Considerações do Professor e Histórico de Atas Pedagógicas"**, para cada componente curricular que você leciona:
+   - Consulte o **Histórico das atas pedagógicas anteriores** (e clique em **"Copiar"** caso deseje reaproveitar o texto).
+   - Preencha o campo **"Considerações do Professor"** e clique no botão **"Salvar Considerações"**.
+3. Abaixo, você poderá acompanhar em modo somente leitura os **Registros ETEP**, **Registros NAPNE**, o **Parecer Pedagógico do Conselho**, a **Apuração da Votação (Registro CSP)** e a **Deliberação Final** definida pela CSP.
 
 <img
   src="/Manuais/2024-2-ConselhoDeliberativo/assets/images/ata-deliberativa.png"
