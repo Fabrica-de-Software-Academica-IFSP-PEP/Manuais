@@ -1,12 +1,12 @@
 ---
-title: Manual do Usuário do Sistema de Gestão de Conselhos
+title: Manual do Usuário — Conselho de Classe
 sidebar_position: 1
-description: Manual do Usuário do Sistema de Gestão de Conselhos Pedagógicos e Deliberativos do IFSP - Campus Presidente Epitácio
+description: Manual do Usuário do Sistema Conselho de Classe (Conselhos Pedagógicos e Deliberativos) do IFSP - Campus Presidente Epitácio
 ---
 
-# Manual do Usuário do Sistema de Gestão de Conselhos
+# Manual do Usuário — Conselho de Classe
 
-Bem-vindo ao **Manual do Usuário do Sistema de Gestão de Conselhos Pedagógicos e Deliberativos** do IFSP - Campus Presidente Epitácio!
+Bem-vindo ao **Manual do Usuário do Sistema Conselho de Classe** (Conselhos Pedagógicos e Deliberativos) do IFSP - Campus Presidente Epitácio!
 
 Este sistema foi desenvolvido para **modernizar, padronizar e agilizar** os processos relacionados aos **Conselhos de Classe Pedagógicos** e aos **Conselhos Deliberativos**, tanto para os **Cursos Técnicos Integrados ao Ensino Médio** (organizados por bimestre) quanto para os **Cursos Técnicos Concomitantes e Subsequentes** (organizados por semestre).
 
