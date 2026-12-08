@@ -14,7 +14,7 @@ Aqui você encontra a documentação de cada sistema organizada por projeto e se
 
 | Sistema | Semestre | Descrição |
 |---|---|---|
-| [Conselho Deliberativo](./2024-2-ConselhoDeliberativo/) | 2024.2 | Gestão de Conselhos Pedagógicos e Deliberativos |
+| [Conselho de Classe](./2024-2-ConselhoDeliberativo/) | 2024.2 | Gestão de Conselhos Pedagógicos e Deliberativos |
 | [Gestão Nutricional](./2024-2-GestaoNutricionalIFSP/) | 2024.2 | Gestão nutricional do campus |
 | [PEPVagas](./2024-2-PEPVagas/) | 2024.2 | Plataforma de vagas de emprego |
 | [SGRST](./2024-2-Substituicao-Reposicao-Troca-Aulas/) | 2024.2 | Substituição, Reposição e Troca de Aulas |
