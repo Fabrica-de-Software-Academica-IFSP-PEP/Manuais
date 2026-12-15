@@ -1,56 +1,35 @@
 ---
-title: Visão Geral
+title: Manual do usuário do gRED
 sidebar_position: 1
 ---
 
-# RED — Gerenciamento de Regime de Exercícios Domiciliares
+# Manual do usuário do gRED
 
-Documentação dos níveis de acesso e funcionalidades do sistema. Este manual descreve o que cada perfil de usuário pode fazer dentro do RED.
+O gRED organiza o Regime de Exercícios Domiciliares (RED) do IFSP Campus Presidente Epitácio. Cada disciplina vinculada a um RED possui um Plano Especial de Estudos (PEE), que o professor preenche e avalia. O aluno consulta o plano e pode enviar atividades pelo sistema.
 
-| Informação | Detalhe |
-|---|---|
-| **Instituição** | IFSP Campus Presidente Epitácio |
-| **Base legal** | Decreto-lei nº 1.044/1969 |
-| **Versão** | 2026 — Manutenção |
-| **Perfis** | CRA · CSP · Professor · Coordenador |
+## Por onde começar
 
-## Visão Geral do Sistema
+1. Consulte [acesso e senha](./acesso) para entrar no sistema ou ativar o acesso do aluno.
+2. Veja o [fluxo de um RED](./fluxo-red) para entender as etapas, os prazos e as situações.
+3. Siga as instruções do seu nível de acesso:
 
-O RED automatiza e organiza os processos de concessão, acompanhamento e registro do Regime de Exercícios Domiciliares para estudantes afastados por motivos de saúde.
+| Nível de acesso | Principais tarefas |
+| --- | --- |
+| [CRA](./cra) | Cadastrar aluno, abrir RED, acompanhar o resultado e concluir o trâmite de uma recusa. |
+| [Coordenador](./coordenador) | Aprovar ou recusar o RED inicial e associar docentes aos PEEs. |
+| [CSP](./csp) | Associar disciplinas e docentes, acompanhar os PEEs e encerrar o RED com despacho. |
+| [Professor](./professor) | Aceitar o PEE, preencher o plano e avaliar as atividades. |
+| [Aluno](./aluno) | Consultar seus REDs e PEEs e entregar atividades digitais. |
+| [DAE](./dae) | Consultar cadastros, REDs e PEEs. |
+| [Administrador](./administrador) | Manter cadastros e atuar nas etapas administrativas do fluxo. |
 
-O fluxo do processo RED envolve quatro perfis em sequência:
+Para criar ou atualizar cursos, disciplinas e servidores, consulte [cadastros de apoio](./cadastros).
 
-| Passo | Perfil | Ação |
-|---|---|---|
-| 1 | **CRA** | Abre o processo RED e notifica o coordenador |
-| 2 | **Coordenador** | Confirma ou rejeita o processo. Avisa a CSP |
-| 3 | **CSP** | Associa disciplinas ao processo RED do aluno |
-| 4 | **Coordenador** | Associa cada professor à disciplina correspondente |
-| 5 | **Professor** | Preenche o PEE e envia as atividades ao aluno |
-| 6 | **Professor** | Avalia as tarefas e define o % de abono de faltas |
-| 7 | **CRA** | Gera o relatório final de abono de faltas |
+## Termos usados no sistema
 
----
+- **RED:** processo de afastamento do aluno, com período, situação, documentos e disciplinas.
+- **PEE:** plano de uma disciplina do RED. Contém orientações, atividades, prazo de execução, entrega e avaliação.
+- **Prazo de conclusão do RED:** data do fim do afastamento mais 30 dias. Depois dela, o processo aparece como atrasado e continua tramitando até ser encerrado ou arquivado.
+- **Arquivar:** retirar o RED do fluxo com motivo registrado. Seus PEEs também ficam arquivados e disponíveis apenas para consulta.
 
-## Tecnologias do Sistema
-
-Requisitos não funcionais e arquitetura técnica definidos na documentação oficial do RED.
-
-| Tecnologia | Função |
-|---|---|
-| **Angular** | Frontend — Interface do usuário |
-| **Node.js** | Backend — Servidor de aplicação |
-| **Express** | Backend — Gerenciamento de rotas |
-| **MySQL** | Banco de dados relacional |
-| **Prisma ORM** | Mapeamento objeto-relacional |
-| **Nodemailer** | Envio de e-mails automáticos |
-| **SUAP** | Importação de dados externos |
-| **Windows ou Linux** | Sistema operacional do servidor |
-
----
-
-**Desenvolvimento:** Igor Antonio Serafim Siqueira e Igor Matheus Teixeira  
-**Manutenção 2024:** Danilo Domingues Quirino, Murilo Lopes Fray de Oliveira e Natália Aparecida Barreiro Antunes Leonel  
-**Manutenção 1º sem/2026:** Maria Vitoria Marcelino Furrier   
-**Implantação/Manutenção 2º sem/2026:** Cristian Trevelin Roefero   
-**Orientadores:** Prof. André Luís Olivete // Andrea Padovan Jubileu (implantação/manutenção 2 sem 2026) 
+Os botões mostrados nas telas dependem do nível de acesso e da situação do processo. Um botão desabilitado indica que aquela ação não está disponível naquele momento.
